@@ -1,4 +1,4 @@
-# Leroue — complete measured results
+# Leroue - complete measured results
 
 Generated only from frozen public JSON; no new timing runs.
 
@@ -143,7 +143,7 @@ Generated fixtures, not recordings from all nine venues. JSON and Leroue endpoin
 | OKX_Trade | 100000 | 18049990 | 2493130 | 211.8 | 114.2 | 16.7 |
 | Alpaca_Trade | 100000 | 12071340 | 2341137 | 217.1 | 125.9 | 22.7 |
 
-## Current and original native/Node phase measurements — every row
+## Current and original native/Node phase measurements - every row
 
 Median of 3, original JSON MB/s. C archive starts from frames and restores frames; C JSON codecs restore JSON. Node includes JSON-to-frame and exact JSON replay. Disk, network, lease renewals and analytics export excluded.
 
