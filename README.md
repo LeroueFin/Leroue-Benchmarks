@@ -13,13 +13,13 @@ This repository publishes measured results and methodology only. Leroue implemen
 
 ## What is Leroue?
 
-Leroue replaces verbose JSON market feeds (trades, quotes, order-book updates, tickers) with compact, feed-specific binary frames, and stores history in a compact archive. Every price, quantity, timestamp and flag is restored exactly — no rounding, no lost decimals.
+Leroue replaces verbose JSON market feeds (trades, quotes, order-book updates, tickers) with compact, feed-specific binary frames, and stores history in a compact archive. Every price, quantity, timestamp and flag is restored exactly - no rounding, no lost decimals.
 
 One feed profile and one licence give you two modes. Use either on its own, or both as one complete flow:
 
 | Mode | Built for | Headline (real exchange trades) |
 |---|---|---|
-| **Leroue Live** - speed first | Wire, shared memory, trading and risk systems | **42 ns** native C field reads — **over 4× faster than yyjson**; **74–78% less bandwidth** (3.9–4.5× smaller) with **no block-buffering delay** |
+| **Leroue Live** - speed first | Wire, shared memory, trading and risk systems | **42 ns** native C field reads - **over 4× faster than yyjson**; **74–78% less bandwidth** (3.9–4.5× smaller) with **no block-buffering delay** |
 | **Leroue Archive** - storage first | Tick history, end-of-day files, compliance copies, research | **59.1% smaller than ClickHouse**, **63.0% smaller than Parquet**, **62.1% smaller than JSON + zstd-19** - less than half the size in every preset |
 | **Complete flow** - Live → Archive → Replay | Firms that trade on the feed and keep its history | Receive and read at 42 ns, roll straight into archive, restore at about **1.0 GB/s** back into Live frames |
 
@@ -165,7 +165,7 @@ Measured on this day: every trade restored exactly in Live and all three solid a
 
 ## 4. Nine feed formats
 
-Leroue ships layouts for nine venue formats: Binance trades, best bid/ask and order-book updates, Coinbase matches and ticker, OANDA FX pricing, Bybit perpetual trades, OKX trades and Alpaca US stock trades. All nine were checked on 90 generated streams of 10,000 messages at every preset with the previous archive release: every message restored exactly, and no file grew. None of these layouts publishes a derived trade value, so the current release writes the same archives for them (checked byte for byte on 54 generated streams). Results are in `archive/column-delta-synthetic.json` and `live/`. Your own feed will have its own numbers — send a sample for a measured pilot.
+Leroue ships layouts for nine venue formats: Binance trades, best bid/ask and order-book updates, Coinbase matches and ticker, OANDA FX pricing, Bybit perpetual trades, OKX trades and Alpaca US stock trades. All nine were checked on 90 generated streams of 10,000 messages at every preset with the previous archive release: every message restored exactly, and no file grew. None of these layouts publishes a derived trade value, so the current release writes the same archives for them (checked byte for byte on 54 generated streams). Results are in `archive/column-delta-synthetic.json` and `live/`. Your own feed will have its own numbers - send a sample for a measured pilot.
 
 ---
 
