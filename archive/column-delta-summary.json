@@ -1,0 +1,511 @@
+{
+  "metadata": {
+    "date": "2026-12-01T08:50:19.780Z",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "node": "v22.23.5",
+    "profileBytes": 292,
+    "scope": "Complete real historical day; 10k rolling files, original seven-column adapter and profile unchanged; indexed Fast 1k chunks; no speed claims.",
+    "notes": "Old and new measured with the same archive implementation/compressor using the same input/profile; complete original archive retained on ties. Historical timings and sizes remain frozen separately. No universal competitor or zero-overhead guarantee."
+  },
+  "synthetic": {
+    "tests": 90,
+    "messages": 900000,
+    "totals": [
+      {
+        "level": 3,
+        "legacyBytes": 14800105,
+        "newBytes": 14799685,
+        "savedBytes": 420,
+        "smallerPct": 0,
+        "improvedFiles": 4,
+        "regressions": 0
+      },
+      {
+        "level": 7,
+        "legacyBytes": 14751392,
+        "newBytes": 14751008,
+        "savedBytes": 384,
+        "smallerPct": 0,
+        "improvedFiles": 3,
+        "regressions": 0
+      },
+      {
+        "level": 19,
+        "legacyBytes": 14392724,
+        "newBytes": 14392208,
+        "savedBytes": 516,
+        "smallerPct": 0,
+        "improvedFiles": 6,
+        "regressions": 0
+      }
+    ],
+    "feeds": [
+      {
+        "feed": "Binance_A",
+        "totals": [
+          {
+            "level": 3,
+            "legacyBytes": 687534,
+            "newBytes": 687534,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          },
+          {
+            "level": 7,
+            "legacyBytes": 686592,
+            "newBytes": 686592,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          },
+          {
+            "level": 19,
+            "legacyBytes": 645146,
+            "newBytes": 645146,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          }
+        ]
+      },
+      {
+        "feed": "Binance_Book",
+        "totals": [
+          {
+            "level": 3,
+            "legacyBytes": 1033276,
+            "newBytes": 1033276,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          },
+          {
+            "level": 7,
+            "legacyBytes": 1032793,
+            "newBytes": 1032793,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          },
+          {
+            "level": 19,
+            "legacyBytes": 996855,
+            "newBytes": 996855,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          }
+        ]
+      },
+      {
+        "feed": "Binance_Depth",
+        "totals": [
+          {
+            "level": 3,
+            "legacyBytes": 2412183,
+            "newBytes": 2412183,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          },
+          {
+            "level": 7,
+            "legacyBytes": 2397667,
+            "newBytes": 2397667,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          },
+          {
+            "level": 19,
+            "legacyBytes": 2312801,
+            "newBytes": 2312801,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          }
+        ]
+      },
+      {
+        "feed": "Coinbase_B",
+        "totals": [
+          {
+            "level": 3,
+            "legacyBytes": 4191665,
+            "newBytes": 4191665,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          },
+          {
+            "level": 7,
+            "legacyBytes": 4187577,
+            "newBytes": 4187577,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          },
+          {
+            "level": 19,
+            "legacyBytes": 4137497,
+            "newBytes": 4137497,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          }
+        ]
+      },
+      {
+        "feed": "Coinbase_Ticker",
+        "totals": [
+          {
+            "level": 3,
+            "legacyBytes": 1749065,
+            "newBytes": 1749065,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          },
+          {
+            "level": 7,
+            "legacyBytes": 1744038,
+            "newBytes": 1744038,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          },
+          {
+            "level": 19,
+            "legacyBytes": 1706745,
+            "newBytes": 1706745,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          }
+        ]
+      },
+      {
+        "feed": "OANDA_C",
+        "totals": [
+          {
+            "level": 3,
+            "legacyBytes": 429911,
+            "newBytes": 429738,
+            "savedBytes": 173,
+            "smallerPct": 0.04,
+            "improvedFiles": 2,
+            "regressions": 0
+          },
+          {
+            "level": 7,
+            "legacyBytes": 429293,
+            "newBytes": 429176,
+            "savedBytes": 117,
+            "smallerPct": 0.03,
+            "improvedFiles": 1,
+            "regressions": 0
+          },
+          {
+            "level": 19,
+            "legacyBytes": 432302,
+            "newBytes": 431987,
+            "savedBytes": 315,
+            "smallerPct": 0.07,
+            "improvedFiles": 4,
+            "regressions": 0
+          }
+        ]
+      },
+      {
+        "feed": "Bybit_Trade",
+        "totals": [
+          {
+            "level": 3,
+            "legacyBytes": 2993205,
+            "newBytes": 2993205,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          },
+          {
+            "level": 7,
+            "legacyBytes": 2985840,
+            "newBytes": 2985840,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          },
+          {
+            "level": 19,
+            "legacyBytes": 2939993,
+            "newBytes": 2939993,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          }
+        ]
+      },
+      {
+        "feed": "OKX_Trade",
+        "totals": [
+          {
+            "level": 3,
+            "legacyBytes": 636102,
+            "newBytes": 636102,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          },
+          {
+            "level": 7,
+            "legacyBytes": 629159,
+            "newBytes": 629159,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          },
+          {
+            "level": 19,
+            "legacyBytes": 592621,
+            "newBytes": 592621,
+            "savedBytes": 0,
+            "smallerPct": 0,
+            "improvedFiles": 0,
+            "regressions": 0
+          }
+        ]
+      },
+      {
+        "feed": "Alpaca_Trade",
+        "totals": [
+          {
+            "level": 3,
+            "legacyBytes": 667164,
+            "newBytes": 666917,
+            "savedBytes": 247,
+            "smallerPct": 0.04,
+            "improvedFiles": 2,
+            "regressions": 0
+          },
+          {
+            "level": 7,
+            "legacyBytes": 658433,
+            "newBytes": 658166,
+            "savedBytes": 267,
+            "smallerPct": 0.04,
+            "improvedFiles": 2,
+            "regressions": 0
+          },
+          {
+            "level": 19,
+            "legacyBytes": 628764,
+            "newBytes": 628563,
+            "savedBytes": 201,
+            "smallerPct": 0.03,
+            "improvedFiles": 2,
+            "regressions": 0
+          }
+        ]
+      }
+    ]
+  },
+  "real": {
+    "batches": 129,
+    "messages": 1278589,
+    "profileBytes": 292,
+    "jsonBytes": 148939390,
+    "jsonZstd19Bytes": 12574223,
+    "totals": [
+      {
+        "level": 3,
+        "legacyBytes": 13042429,
+        "newBytes": 11151712,
+        "savedBytes": 1890717,
+        "smallerPct": 14.5,
+        "improvedFiles": 129,
+        "regressions": 0,
+        "netBytes": 11152004,
+        "vsJsonZstd19Pct": 11.31
+      },
+      {
+        "level": 7,
+        "legacyBytes": 12858575,
+        "newBytes": 11000932,
+        "savedBytes": 1857643,
+        "smallerPct": 14.45,
+        "improvedFiles": 129,
+        "regressions": 0,
+        "netBytes": 11001224,
+        "vsJsonZstd19Pct": 12.51
+      },
+      {
+        "level": 19,
+        "legacyBytes": 11657915,
+        "newBytes": 10537119,
+        "savedBytes": 1120796,
+        "smallerPct": 9.61,
+        "improvedFiles": 129,
+        "regressions": 0,
+        "netBytes": 10537411,
+        "vsJsonZstd19Pct": 16.2
+      }
+    ],
+    "indexedFastNetBytes": 12044934,
+    "markets": [
+      {
+        "symbol": "BTCUSDT",
+        "totals": [
+          {
+            "level": 3,
+            "legacyBytes": 10827019,
+            "newBytes": 9460175,
+            "savedBytes": 1366844,
+            "smallerPct": 12.62,
+            "improvedFiles": 112,
+            "regressions": 0
+          },
+          {
+            "level": 7,
+            "legacyBytes": 10662918,
+            "newBytes": 9329680,
+            "savedBytes": 1333238,
+            "smallerPct": 12.5,
+            "improvedFiles": 112,
+            "regressions": 0
+          },
+          {
+            "level": 19,
+            "legacyBytes": 9884986,
+            "newBytes": 8908237,
+            "savedBytes": 976749,
+            "smallerPct": 9.88,
+            "improvedFiles": 112,
+            "regressions": 0
+          }
+        ],
+        "jsonZstd19Bytes": 10830062
+      },
+      {
+        "symbol": "LTCUSDT",
+        "totals": [
+          {
+            "level": 3,
+            "legacyBytes": 899175,
+            "newBytes": 689150,
+            "savedBytes": 210025,
+            "smallerPct": 23.36,
+            "improvedFiles": 7,
+            "regressions": 0
+          },
+          {
+            "level": 7,
+            "legacyBytes": 891618,
+            "newBytes": 679471,
+            "savedBytes": 212147,
+            "smallerPct": 23.79,
+            "improvedFiles": 7,
+            "regressions": 0
+          },
+          {
+            "level": 19,
+            "legacyBytes": 716917,
+            "newBytes": 661602,
+            "savedBytes": 55315,
+            "smallerPct": 7.72,
+            "improvedFiles": 7,
+            "regressions": 0
+          }
+        ],
+        "jsonZstd19Bytes": 721840
+      },
+      {
+        "symbol": "LINKUSDT",
+        "totals": [
+          {
+            "level": 3,
+            "legacyBytes": 1316235,
+            "newBytes": 1002387,
+            "savedBytes": 313848,
+            "smallerPct": 23.84,
+            "improvedFiles": 10,
+            "regressions": 0
+          },
+          {
+            "level": 7,
+            "legacyBytes": 1304039,
+            "newBytes": 991781,
+            "savedBytes": 312258,
+            "smallerPct": 23.95,
+            "improvedFiles": 10,
+            "regressions": 0
+          },
+          {
+            "level": 19,
+            "legacyBytes": 1056012,
+            "newBytes": 967280,
+            "savedBytes": 88732,
+            "smallerPct": 8.4,
+            "improvedFiles": 10,
+            "regressions": 0
+          }
+        ],
+        "jsonZstd19Bytes": 1022321
+      }
+    ],
+    "competitors": [
+      {
+        "name": "JSON + zstd-19",
+        "bytes": 12574223,
+        "denseSmallerPct": 16.2,
+        "fastSmallerPct": 11.31
+      },
+      {
+        "name": "Parquet + zstd-19",
+        "bytes": 12892714,
+        "denseSmallerPct": 18.27,
+        "fastSmallerPct": 13.5
+      },
+      {
+        "name": "ClickHouse tuned zstd-19",
+        "bytes": 11663230,
+        "denseSmallerPct": 9.65,
+        "fastSmallerPct": 4.38
+      },
+      {
+        "name": "JSON + gzip-9",
+        "bytes": 17086220,
+        "denseSmallerPct": 38.33,
+        "fastSmallerPct": 34.73
+      }
+    ]
+  },
+  "phaseMetadata": {
+    "date": "2026-12-01T08:52:35.880Z",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "repeats": 3,
+    "compiler": "cc -O3",
+    "memory": "Fresh process per phase, Linux VmHWM. Decode reads archives prepared by a separate encode process. Includes runtime/inputs/allocations, NOT isolated codec working memory.",
+    "timing": "Median of 3, original JSON MB/s. C archive starts from frames and restores frames; C JSON codecs restore JSON. Node includes JSON-to-frame and exact JSON replay. Disk, network, lease renewals and analytics export excluded."
+  }
+}

@@ -1,0 +1,2710 @@
+{
+  "metadata": {
+    "date": "2026-12-01T08:47:56.789Z",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "node": "v22.23.5",
+    "scope": "Nine stock profiles x ten generated 10,000-message streams x levels 3/7/19; size/replay only, not speed."
+  },
+  "rows": [
+    {
+      "feed": "Binance_A",
+      "seed": 11,
+      "messages": 10000,
+      "jsonBytes": 1354979,
+      "inputSha256": "5382ff6bc5b7d998f5e9b66120643d8d6301d49e23564f7b6c8750de25c0ba3b",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 68763,
+          "newBytes": 68763,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 68729,
+          "newBytes": 68729,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 64193,
+          "newBytes": 64193,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_A",
+      "seed": 23,
+      "messages": 10000,
+      "jsonBytes": 1355024,
+      "inputSha256": "cf1a821e4426ae136cb5a0169deeaa5ad9def0d9aa77682b751d501053df45b7",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 68776,
+          "newBytes": 68776,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 68694,
+          "newBytes": 68694,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 64677,
+          "newBytes": 64677,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_A",
+      "seed": 37,
+      "messages": 10000,
+      "jsonBytes": 1355013,
+      "inputSha256": "d42eef773fcfd0811631eaa429873620cefa1b61348ab8879af03938ca412033",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 68764,
+          "newBytes": 68764,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 68719,
+          "newBytes": 68719,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 64642,
+          "newBytes": 64642,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_A",
+      "seed": 41,
+      "messages": 10000,
+      "jsonBytes": 1354966,
+      "inputSha256": "5722561397e92a884d7ecab7bd5fe2a590dba23b4ecdc3256f02526069c46f65",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 68758,
+          "newBytes": 68758,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 68600,
+          "newBytes": 68600,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 64579,
+          "newBytes": 64579,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_A",
+      "seed": 53,
+      "messages": 10000,
+      "jsonBytes": 1355021,
+      "inputSha256": "0b8e04a3eadfc4b9ec50fcfed2d964c2424507fa1042b5eea9a0e310a821716d",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 68778,
+          "newBytes": 68778,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 68768,
+          "newBytes": 68768,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 64236,
+          "newBytes": 64236,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_A",
+      "seed": 67,
+      "messages": 10000,
+      "jsonBytes": 1355046,
+      "inputSha256": "5860301e0d64ee1e9f5691053d54b13a94eeb122e7e319d2b9133bb7ad4e9052",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 68686,
+          "newBytes": 68686,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 68579,
+          "newBytes": 68579,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 64650,
+          "newBytes": 64650,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_A",
+      "seed": 79,
+      "messages": 10000,
+      "jsonBytes": 1355010,
+      "inputSha256": "297b4a8d75bd29d90bd2f8ce51afa545f6f82da9c0a6aff791a168d28b9a5f8f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 68722,
+          "newBytes": 68722,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 68615,
+          "newBytes": 68615,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 64675,
+          "newBytes": 64675,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_A",
+      "seed": 83,
+      "messages": 10000,
+      "jsonBytes": 1355076,
+      "inputSha256": "2ea682809f7e7e95279b189ae3281d006d178d5d70eddbda9fd2ea6cfa9d40d2",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 68737,
+          "newBytes": 68737,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 68648,
+          "newBytes": 68648,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 64570,
+          "newBytes": 64570,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_A",
+      "seed": 97,
+      "messages": 10000,
+      "jsonBytes": 1354962,
+      "inputSha256": "bdd903c52bcd8d106cf8f540aedf9d9557ce8db1da559360cc23c17411776269",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 68799,
+          "newBytes": 68799,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 68610,
+          "newBytes": 68610,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 64298,
+          "newBytes": 64298,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_A",
+      "seed": 101,
+      "messages": 10000,
+      "jsonBytes": 1354930,
+      "inputSha256": "df05fbdd56b475c627fa12f64c5e72e8c565b2064f6fdce47d2dbd0d66195a73",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 68751,
+          "newBytes": 68751,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 68630,
+          "newBytes": 68630,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 64626,
+          "newBytes": 64626,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 11,
+      "messages": 10000,
+      "jsonBytes": 1080000,
+      "inputSha256": "63935604b33a15f6e7a7e3a8c4b99f2bcc1bc321cbec10040d23c049d1b09f54",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 102200,
+          "newBytes": 102200,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 102208,
+          "newBytes": 102208,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 98318,
+          "newBytes": 98318,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 23,
+      "messages": 10000,
+      "jsonBytes": 1080000,
+      "inputSha256": "381a8f184e774e43769bd78c07ba861bb2f3e1f2048b5597689dde0a106bb611",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 102221,
+          "newBytes": 102221,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 102153,
+          "newBytes": 102153,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 98838,
+          "newBytes": 98838,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 37,
+      "messages": 10000,
+      "jsonBytes": 1080000,
+      "inputSha256": "7221a98e395dc6e42efbf05b74f7d6fa6e338eb140aba319cf030bd52a06161c",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 109225,
+          "newBytes": 109225,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 109224,
+          "newBytes": 109224,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 105209,
+          "newBytes": 105209,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 41,
+      "messages": 10000,
+      "jsonBytes": 1080000,
+      "inputSha256": "c1c500035e41bd8d6d4072a33c5a1f7d9741a1e0b75128f026fd27619c68deea",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 102284,
+          "newBytes": 102284,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 102246,
+          "newBytes": 102246,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 98477,
+          "newBytes": 98477,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 53,
+      "messages": 10000,
+      "jsonBytes": 1080000,
+      "inputSha256": "c2ff20c0056288b5e80caf29d44c9206e1fd8d50df1258706fdec248b74ef3e6",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 102261,
+          "newBytes": 102261,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 102217,
+          "newBytes": 102217,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 98822,
+          "newBytes": 98822,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 67,
+      "messages": 10000,
+      "jsonBytes": 1080000,
+      "inputSha256": "1b405be03f34ec4194a340a4736f9b8b98e26fc227b47d4fc5bfa6be03253469",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 102201,
+          "newBytes": 102201,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 102121,
+          "newBytes": 102121,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 98812,
+          "newBytes": 98812,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 79,
+      "messages": 10000,
+      "jsonBytes": 1080000,
+      "inputSha256": "4d7ca87a8dc07110469ab4887f920916fe5f1491a654c24f6cd34c5f7e7459a5",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 102177,
+          "newBytes": 102177,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 102145,
+          "newBytes": 102145,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 98381,
+          "newBytes": 98381,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 83,
+      "messages": 10000,
+      "jsonBytes": 1080000,
+      "inputSha256": "eed74cac001f1e47c643a002c024165042c18a5e3abcc51ed673e629fa2fdf41",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 102289,
+          "newBytes": 102289,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 102233,
+          "newBytes": 102233,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 98914,
+          "newBytes": 98914,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 97,
+      "messages": 10000,
+      "jsonBytes": 1080000,
+      "inputSha256": "ace59292ed097783063b7a4f9cf66a9401a0bcd79e8a26859478b59d7959acb6",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 106264,
+          "newBytes": 106264,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 106158,
+          "newBytes": 106158,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 102675,
+          "newBytes": 102675,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 101,
+      "messages": 10000,
+      "jsonBytes": 1080000,
+      "inputSha256": "a569647e43cf28d32658ceed60ffb92843dcdab4adc8cbbede2c3d59fa42a013",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 102154,
+          "newBytes": 102154,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 102088,
+          "newBytes": 102088,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 98409,
+          "newBytes": 98409,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 11,
+      "messages": 10000,
+      "jsonBytes": 2566304,
+      "inputSha256": "e4c30cb7fdf670a26bd806857a4322970148f4b48a35973e3ba8d3526a42aa22",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 241984,
+          "newBytes": 241984,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 240431,
+          "newBytes": 240431,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 231904,
+          "newBytes": 231904,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 23,
+      "messages": 10000,
+      "jsonBytes": 2560672,
+      "inputSha256": "0c78a2a524f685182b67a7e6b860b65c74c947a78dd78b0d9774a6b69690beab",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 241210,
+          "newBytes": 241210,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 239723,
+          "newBytes": 239723,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 231297,
+          "newBytes": 231297,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 37,
+      "messages": 10000,
+      "jsonBytes": 2552160,
+      "inputSha256": "5ea9a06ab72a6bac1d8618da2c3422bd4a6fe80c8117577c3fa6ad5346dd46d8",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 240356,
+          "newBytes": 240356,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 238987,
+          "newBytes": 238987,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 230331,
+          "newBytes": 230331,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 41,
+      "messages": 10000,
+      "jsonBytes": 2561088,
+      "inputSha256": "8cc899a973f56a11281f40899c6c403f7a7ebe8a9ac80bb025d918b38104e99e",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 241778,
+          "newBytes": 241778,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 240450,
+          "newBytes": 240450,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 231998,
+          "newBytes": 231998,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 53,
+      "messages": 10000,
+      "jsonBytes": 2562528,
+      "inputSha256": "550be8bc16b6960ed048395c42303710040483abdbf42fd44b9f52526ceed340",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 241963,
+          "newBytes": 241963,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 240386,
+          "newBytes": 240386,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 231840,
+          "newBytes": 231840,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 67,
+      "messages": 10000,
+      "jsonBytes": 2556768,
+      "inputSha256": "db1a003c11c545edf9518958a4e1fd3b97a9411572db000dfe4bb72e742ea0dc",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 240997,
+          "newBytes": 240997,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 239546,
+          "newBytes": 239546,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 231139,
+          "newBytes": 231139,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 79,
+      "messages": 10000,
+      "jsonBytes": 2560192,
+      "inputSha256": "0a7b08e23c379a7373fec0f4e569f9dbb6f4265812635fe400609c267384ccd1",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 241357,
+          "newBytes": 241357,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 239944,
+          "newBytes": 239944,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 231499,
+          "newBytes": 231499,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 83,
+      "messages": 10000,
+      "jsonBytes": 2550944,
+      "inputSha256": "7702eb595c5d2d19380e65146678ec7a96e0823e3f79e744a2cad7a7cf205995",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 240426,
+          "newBytes": 240426,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 238909,
+          "newBytes": 238909,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 230280,
+          "newBytes": 230280,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 97,
+      "messages": 10000,
+      "jsonBytes": 2561472,
+      "inputSha256": "a306d14537a132c2449e816f84de4e26f2d3e5824a18b3b6ee91a4763c73fb38",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 241694,
+          "newBytes": 241694,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 240332,
+          "newBytes": 240332,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 232215,
+          "newBytes": 232215,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 101,
+      "messages": 10000,
+      "jsonBytes": 2554336,
+      "inputSha256": "4f7e7d3b8a448d1f7e221f8f24832d7fe93de1839474c7dd6e9c08514942d475",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 240418,
+          "newBytes": 240418,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 238959,
+          "newBytes": 238959,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 230298,
+          "newBytes": 230298,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 11,
+      "messages": 10000,
+      "jsonBytes": 2864934,
+      "inputSha256": "a2647b465a527f5a1453ddb86f586c1c9b6a86bc6e7d2b0b8a3df8e72af04cfd",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 419193,
+          "newBytes": 419193,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 418782,
+          "newBytes": 418782,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 413694,
+          "newBytes": 413694,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 23,
+      "messages": 10000,
+      "jsonBytes": 2865003,
+      "inputSha256": "6cf581cb8d762191c5b7a1fde22d1ef77f36d6d55c449f17a9aa1fb1c90f3cf4",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 419160,
+          "newBytes": 419160,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 418738,
+          "newBytes": 418738,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 413763,
+          "newBytes": 413763,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 37,
+      "messages": 10000,
+      "jsonBytes": 2864930,
+      "inputSha256": "c2daf970cc14927dc643e0838b3ef6367feccb3a72638bc8b775571081fd3d81",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 419350,
+          "newBytes": 419350,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 418848,
+          "newBytes": 418848,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 413677,
+          "newBytes": 413677,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 41,
+      "messages": 10000,
+      "jsonBytes": 2864919,
+      "inputSha256": "07e44163c59b2a57ee1f2b4b9bb23a66d4404494820dbaab04c308f0521c352e",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 419249,
+          "newBytes": 419249,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 418859,
+          "newBytes": 418859,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 413831,
+          "newBytes": 413831,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 53,
+      "messages": 10000,
+      "jsonBytes": 2865021,
+      "inputSha256": "771683447a732bc94c7c4ac6e4544da62add8a723ee9b50bba51069045c222ed",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 419090,
+          "newBytes": 419090,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 418684,
+          "newBytes": 418684,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 413764,
+          "newBytes": 413764,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 67,
+      "messages": 10000,
+      "jsonBytes": 2864998,
+      "inputSha256": "589717378a7146eb90fcc26f853799bfa21064809bcc0787c6aca52cbefb0442",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 419082,
+          "newBytes": 419082,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 418692,
+          "newBytes": 418692,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 413777,
+          "newBytes": 413777,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 79,
+      "messages": 10000,
+      "jsonBytes": 2865107,
+      "inputSha256": "2c5640fa3f18c17dee03b2547ed5075c3e955a4f400844f9baafc8b913f8de0d",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 419053,
+          "newBytes": 419053,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 418680,
+          "newBytes": 418680,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 413567,
+          "newBytes": 413567,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 83,
+      "messages": 10000,
+      "jsonBytes": 2864968,
+      "inputSha256": "f53d024436c51d2d9c3afa9cc9b9262e941f60aa0c4a0ac8f9406ff716d5696c",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 419234,
+          "newBytes": 419234,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 418818,
+          "newBytes": 418818,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 413769,
+          "newBytes": 413769,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 97,
+      "messages": 10000,
+      "jsonBytes": 2864961,
+      "inputSha256": "c41c1c5cb95899c3bb2234ab34de4b81a4d37cdbb82ebf6f94695156e7834c90",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 419140,
+          "newBytes": 419140,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 418720,
+          "newBytes": 418720,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 413792,
+          "newBytes": 413792,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 101,
+      "messages": 10000,
+      "jsonBytes": 2864923,
+      "inputSha256": "ac2a5f6b29ac088e04762db026e2c8eba9e204554449fedd08d074df15b0b193",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 419114,
+          "newBytes": 419114,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 418756,
+          "newBytes": 418756,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 413863,
+          "newBytes": 413863,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 11,
+      "messages": 10000,
+      "jsonBytes": 4084938,
+      "inputSha256": "f585f727c8f9dd9df262cfb4fd1ade5c00019ed289fa75d6850c52c6c2dbabda",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 175424,
+          "newBytes": 175424,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 174323,
+          "newBytes": 174323,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 170415,
+          "newBytes": 170415,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 23,
+      "messages": 10000,
+      "jsonBytes": 4085013,
+      "inputSha256": "d2f3d08272673e70250c2b170801891599ca2b19f973dbe5ffe5fd3499e829f1",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 175868,
+          "newBytes": 175868,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 175496,
+          "newBytes": 175496,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 171386,
+          "newBytes": 171386,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 37,
+      "messages": 10000,
+      "jsonBytes": 4084990,
+      "inputSha256": "3797710268a5f403bc4f91cb5a07f2cb1aaf32b58433cbfec252cc3e2e72a4c3",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 174609,
+          "newBytes": 174609,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 174091,
+          "newBytes": 174091,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 170202,
+          "newBytes": 170202,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 41,
+      "messages": 10000,
+      "jsonBytes": 4084941,
+      "inputSha256": "650d9019edb51914088047e87b24687652cd35d4104d2507ea8ebc0e3b3983a0",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 174816,
+          "newBytes": 174816,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 174412,
+          "newBytes": 174412,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 170477,
+          "newBytes": 170477,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 53,
+      "messages": 10000,
+      "jsonBytes": 4085056,
+      "inputSha256": "cff6fc0f8f3666bcf8e6fdc6d0b27d5c1acee5c907cf68774cd7598a874edb6d",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 174515,
+          "newBytes": 174515,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 174041,
+          "newBytes": 174041,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 170531,
+          "newBytes": 170531,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 67,
+      "messages": 10000,
+      "jsonBytes": 4084977,
+      "inputSha256": "848c5c69e3937684a483be373671127165af18dfa84a4db4af4c1153178f5bf2",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 174743,
+          "newBytes": 174743,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 174341,
+          "newBytes": 174341,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 170579,
+          "newBytes": 170579,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 79,
+      "messages": 10000,
+      "jsonBytes": 4084962,
+      "inputSha256": "4726cecf57e1c9f3a88e34c9e7c0693257ce333543728e4dc32d5709e38dbf2f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 174471,
+          "newBytes": 174471,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 173977,
+          "newBytes": 173977,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 170479,
+          "newBytes": 170479,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 83,
+      "messages": 10000,
+      "jsonBytes": 4085001,
+      "inputSha256": "fd5818ac06fe2894cf52f623c1162d8cd0a5f670dca6b91d688df0e486c076d2",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 175164,
+          "newBytes": 175164,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 174788,
+          "newBytes": 174788,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 171759,
+          "newBytes": 171759,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 97,
+      "messages": 10000,
+      "jsonBytes": 4084978,
+      "inputSha256": "ef5d9e522190ac856919ce6f6b8cb6fd3c991b85e81cce8f128d63225f907b09",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 175006,
+          "newBytes": 175006,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 174494,
+          "newBytes": 174494,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 170332,
+          "newBytes": 170332,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 101,
+      "messages": 10000,
+      "jsonBytes": 4085005,
+      "inputSha256": "6e9a11aa183fe75d1c2edc11c319c42b0703569b35f12122ad7a332e9ce67d5f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 174449,
+          "newBytes": 174449,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 174075,
+          "newBytes": 174075,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 170585,
+          "newBytes": 170585,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 11,
+      "messages": 10000,
+      "jsonBytes": 3440000,
+      "inputSha256": "62072d470865fcc80b0133da705d90149f3dcdd5b0f0784976e6f0ddddea74d0",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 42970,
+          "newBytes": 42970,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 42908,
+          "newBytes": 42908,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 43053,
+          "newBytes": 43053,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 23,
+      "messages": 10000,
+      "jsonBytes": 3440000,
+      "inputSha256": "a0e4c864be03f9c038ada784fa07872fabce988299e591e2575c00c9a7a141e3",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 42971,
+          "newBytes": 42971,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 42911,
+          "newBytes": 42911,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 43276,
+          "newBytes": 43276,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 37,
+      "messages": 10000,
+      "jsonBytes": 3440000,
+      "inputSha256": "c4f4ad2d0202cfcbcb7f885953727031cd19f6ad50dbf6e750cad4bd295e80c7",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 43003,
+          "newBytes": 43003,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 42943,
+          "newBytes": 42943,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 43083,
+          "newBytes": 43083,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 41,
+      "messages": 10000,
+      "jsonBytes": 3440000,
+      "inputSha256": "427e58c396fdff7455c34c89cf835f9a39ece06ca2b0774a894eec1c083ee64c",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 42955,
+          "newBytes": 42955,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 42895,
+          "newBytes": 42895,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 43251,
+          "newBytes": 43251,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 53,
+      "messages": 10000,
+      "jsonBytes": 3440000,
+      "inputSha256": "4c2e9bbc507b19a227e6fe72ea09bc11e14c2fbe704545e953d2bbb50b936470",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 42996,
+          "newBytes": 42848,
+          "savedBytes": 148,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 42935,
+          "newBytes": 42818,
+          "savedBytes": 117,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 43328,
+          "newBytes": 43239,
+          "savedBytes": 89,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 67,
+      "messages": 10000,
+      "jsonBytes": 3440000,
+      "inputSha256": "c5acf500ead55e1537e251b1476be6d21454cb4d95981b2fe50aff0ace044bae",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 43007,
+          "newBytes": 43007,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 42945,
+          "newBytes": 42945,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 43282,
+          "newBytes": 43282,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 79,
+      "messages": 10000,
+      "jsonBytes": 3440000,
+      "inputSha256": "2edfb52d00759f2b26253f4934f47b975e1354fafb4fe941a029c7a4dc57ca01",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 43017,
+          "newBytes": 42992,
+          "savedBytes": 25,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 42953,
+          "newBytes": 42953,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 43264,
+          "newBytes": 43213,
+          "savedBytes": 51,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 83,
+      "messages": 10000,
+      "jsonBytes": 3440000,
+      "inputSha256": "e5fec68df9540e04dc86c46167130d1db4c8a1fff485b4a69ae107ab58504979",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 43007,
+          "newBytes": 43007,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 42944,
+          "newBytes": 42944,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 43304,
+          "newBytes": 43288,
+          "savedBytes": 16,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 97,
+      "messages": 10000,
+      "jsonBytes": 3440000,
+      "inputSha256": "2e802e2729367983daeb9c005af566a6bf5c24d32d0489a54b11a58045b196ba",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 42998,
+          "newBytes": 42998,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 42935,
+          "newBytes": 42935,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 43169,
+          "newBytes": 43010,
+          "savedBytes": 159,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 101,
+      "messages": 10000,
+      "jsonBytes": 3440000,
+      "inputSha256": "577c2789826666e8a0a360cb00c80c326c8a71966260a5ba2882a34b62127fd8",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 42987,
+          "newBytes": 42987,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 42924,
+          "newBytes": 42924,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 43292,
+          "newBytes": 43292,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 11,
+      "messages": 10000,
+      "jsonBytes": 2923960,
+      "inputSha256": "1745858f19d4a81335b8b6be8e292e2153e0606e25dc15e2900356625063329c",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 299429,
+          "newBytes": 299429,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 298763,
+          "newBytes": 298763,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 294048,
+          "newBytes": 294048,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 23,
+      "messages": 10000,
+      "jsonBytes": 2931377,
+      "inputSha256": "743fe00773c4c3c7e7f7ee3e86ef955d4517ea215c5d567d07c7b11536348845",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 300206,
+          "newBytes": 300206,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 299523,
+          "newBytes": 299523,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 294984,
+          "newBytes": 294984,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 37,
+      "messages": 10000,
+      "jsonBytes": 2928300,
+      "inputSha256": "7585f08c1c0bf82ae8774431e88af777313aa93723a2d80f2b2493857d58744f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 299935,
+          "newBytes": 299935,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 299164,
+          "newBytes": 299164,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 294424,
+          "newBytes": 294424,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 41,
+      "messages": 10000,
+      "jsonBytes": 2918443,
+      "inputSha256": "ed70456e6a6f16da947757b94bf2e2733b867841780979a04f987cce706d7f8c",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 298457,
+          "newBytes": 298457,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 297788,
+          "newBytes": 297788,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 293187,
+          "newBytes": 293187,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 53,
+      "messages": 10000,
+      "jsonBytes": 2931995,
+      "inputSha256": "c9be85417b65c1ad5db871bba73f631c3070eff1e369c4f6f0621ec835938efa",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 299993,
+          "newBytes": 299993,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 299483,
+          "newBytes": 299483,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 295001,
+          "newBytes": 295001,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 67,
+      "messages": 10000,
+      "jsonBytes": 2923991,
+      "inputSha256": "38a11f92b3446f3d25359e96d609365677221b8a7e0d08399df73e36905d8402",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 298996,
+          "newBytes": 298996,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 298293,
+          "newBytes": 298293,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 293772,
+          "newBytes": 293772,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 79,
+      "messages": 10000,
+      "jsonBytes": 2921901,
+      "inputSha256": "2f87794520225fbf0ceabdeb632a3fedc32d0580f799a4a9abb075382a4daf61",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 299010,
+          "newBytes": 299010,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 297969,
+          "newBytes": 297969,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 293459,
+          "newBytes": 293459,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 83,
+      "messages": 10000,
+      "jsonBytes": 2932495,
+      "inputSha256": "025d8b1a4d1c60773121f4a6fb812b237f949bfc3097dc9f7f5569f107191f2d",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 300248,
+          "newBytes": 300248,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 300080,
+          "newBytes": 300080,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 295020,
+          "newBytes": 295020,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 97,
+      "messages": 10000,
+      "jsonBytes": 2913424,
+      "inputSha256": "93bf18c81bc7e91398f3cc1ff75cffe390173d6e3d286ce7a9993b7d8b8176e9",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 298058,
+          "newBytes": 298058,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 296909,
+          "newBytes": 296909,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 292570,
+          "newBytes": 292570,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 101,
+      "messages": 10000,
+      "jsonBytes": 2920934,
+      "inputSha256": "0319e1dea7f126eb9f5b5c52eec56c541b937fbb7b2981bf5e268a5885f063bb",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 298873,
+          "newBytes": 298873,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 297868,
+          "newBytes": 297868,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 293528,
+          "newBytes": 293528,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 11,
+      "messages": 10000,
+      "jsonBytes": 1815029,
+      "inputSha256": "310e71601813fc2e17bfb2d30a736d647ed2dd9183252ad2bddfb0110ee8f903",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 63418,
+          "newBytes": 63418,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 62792,
+          "newBytes": 62792,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 59201,
+          "newBytes": 59201,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 23,
+      "messages": 10000,
+      "jsonBytes": 1815071,
+      "inputSha256": "ddc6cb6f7ed86e8e3785003367ed556b43962c9b501bc712bf8df885782e983b",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 63598,
+          "newBytes": 63598,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 62844,
+          "newBytes": 62844,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 59275,
+          "newBytes": 59275,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 37,
+      "messages": 10000,
+      "jsonBytes": 1815067,
+      "inputSha256": "89742d9e70590431cc5df8e2f6aac47e5b3772129299a615b5e2457bc937ec43",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 63614,
+          "newBytes": 63614,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 62916,
+          "newBytes": 62916,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 59242,
+          "newBytes": 59242,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 41,
+      "messages": 10000,
+      "jsonBytes": 1815045,
+      "inputSha256": "ae8ff62a8aa6ef99acbff89383a901f47f3a93e62dd2138be5ac2e429f94297f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 63554,
+          "newBytes": 63554,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 62939,
+          "newBytes": 62939,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 59322,
+          "newBytes": 59322,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 53,
+      "messages": 10000,
+      "jsonBytes": 1814948,
+      "inputSha256": "098181c36aab703c4cb262b28cca738c5bc492c0a6399a40c5cc44b283ec94c9",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 63708,
+          "newBytes": 63708,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 62831,
+          "newBytes": 62831,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 59274,
+          "newBytes": 59274,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 67,
+      "messages": 10000,
+      "jsonBytes": 1815051,
+      "inputSha256": "e31562632cab7c5da88b3333cc1cdff75aa318ddd7d072d0fecea9c8b94c7535",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 63567,
+          "newBytes": 63567,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 62835,
+          "newBytes": 62835,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 59265,
+          "newBytes": 59265,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 79,
+      "messages": 10000,
+      "jsonBytes": 1815073,
+      "inputSha256": "c348a0e689a844c5a49367e7b07ca48edb2081f50769e163aa6a259464faf582",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 63746,
+          "newBytes": 63746,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 62902,
+          "newBytes": 62902,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 59288,
+          "newBytes": 59288,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 83,
+      "messages": 10000,
+      "jsonBytes": 1814976,
+      "inputSha256": "100268095be4e8a933789cd083f6120820b7ceec2990914fbb98f13633fb9ed9",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 63701,
+          "newBytes": 63701,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 63050,
+          "newBytes": 63050,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 59194,
+          "newBytes": 59194,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 97,
+      "messages": 10000,
+      "jsonBytes": 1814952,
+      "inputSha256": "0c9938a34a96a090fa238299b36ad20e9b57fb3529850ba7fecf4e0a2e6b8b98",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 63612,
+          "newBytes": 63612,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 63105,
+          "newBytes": 63105,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 59313,
+          "newBytes": 59313,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 101,
+      "messages": 10000,
+      "jsonBytes": 1814987,
+      "inputSha256": "7cafa07c98fc63b305877ca567171d33bb7bfa43315d35bb5560bf7b40ebc0cb",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 63584,
+          "newBytes": 63584,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 62945,
+          "newBytes": 62945,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 59247,
+          "newBytes": 59247,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 11,
+      "messages": 10000,
+      "jsonBytes": 1217148,
+      "inputSha256": "9cf0908c54cdb56892bdddf8f1df531e36588c0c93f0f02e8fc1eb9d75356707",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 66827,
+          "newBytes": 66827,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 65932,
+          "newBytes": 65932,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 62936,
+          "newBytes": 62936,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 23,
+      "messages": 10000,
+      "jsonBytes": 1217086,
+      "inputSha256": "9a55c8551c72645b0fcf2a02bc46956cb7255b6f21a715d84e1fb3a4247d4d19",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 66673,
+          "newBytes": 66673,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 65793,
+          "newBytes": 65793,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 62624,
+          "newBytes": 62624,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 37,
+      "messages": 10000,
+      "jsonBytes": 1217040,
+      "inputSha256": "9c0033b0bc18faee0ee6bbe04ce2591848e719aeab10720907df5e3d0a9b3b89",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 66569,
+          "newBytes": 66569,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 65689,
+          "newBytes": 65689,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 62757,
+          "newBytes": 62757,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 41,
+      "messages": 10000,
+      "jsonBytes": 1217430,
+      "inputSha256": "62b7649f70dfc1f30eac194be694a41d4bd44df596640e2c48499ccc693c7d41",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 66985,
+          "newBytes": 66863,
+          "savedBytes": 122,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 66221,
+          "newBytes": 66083,
+          "savedBytes": 138,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 63200,
+          "newBytes": 63100,
+          "savedBytes": 100,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 53,
+      "messages": 10000,
+      "jsonBytes": 1216850,
+      "inputSha256": "c8609e688b3b39e4181979b9da6d9da181971ebcdfdec5e1ddf3278dbd8c8d15",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 66701,
+          "newBytes": 66701,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 65794,
+          "newBytes": 65794,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 62807,
+          "newBytes": 62807,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 67,
+      "messages": 10000,
+      "jsonBytes": 1217289,
+      "inputSha256": "57aac8f1da00f5a7e14c4825c43887bd1c85a6d79a3e139fe2886c0c849b31e1",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 66923,
+          "newBytes": 66923,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 66102,
+          "newBytes": 66102,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 63102,
+          "newBytes": 63102,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 79,
+      "messages": 10000,
+      "jsonBytes": 1217698,
+      "inputSha256": "e38797a7c9e3dad473cc9c8b681ec8e92c82d6b331083fc2b359f9dd33f4d632",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 66576,
+          "newBytes": 66576,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 65705,
+          "newBytes": 65705,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 62780,
+          "newBytes": 62780,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 83,
+      "messages": 10000,
+      "jsonBytes": 1217165,
+      "inputSha256": "e217bc6f84aee366d05d452283776bb73bd317b586aba0fbef82486be5f65d3e",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 66622,
+          "newBytes": 66622,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 65764,
+          "newBytes": 65764,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 62906,
+          "newBytes": 62906,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 97,
+      "messages": 10000,
+      "jsonBytes": 1217005,
+      "inputSha256": "f66c15553b809edc37a2bb5978716ef04468e114ac671b5befd10782781e7427",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 66570,
+          "newBytes": 66445,
+          "savedBytes": 125,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 65662,
+          "newBytes": 65533,
+          "savedBytes": 129,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 62780,
+          "newBytes": 62679,
+          "savedBytes": 101,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 101,
+      "messages": 10000,
+      "jsonBytes": 1217141,
+      "inputSha256": "6cec0b214cade65902592bb1d04d7207a9a25bf35c63fa1f1e00d60e61286bc8",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 66718,
+          "newBytes": 66718,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 65771,
+          "newBytes": 65771,
+          "savedBytes": 0,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 62872,
+          "newBytes": 62872,
+          "savedBytes": 0,
+          "exact": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+json_path,value_json
+study,"""Generated Binance trade-layout wire comparison"""
+date,"""2026-12-09"""
+messages,100000
+sourceSha256,"""18c42cd5f94b1016c3187cc939ce3987362d5372052930e3421bc6a4786060cb"""
+frameSha256,"""980d09d1149a6c3bdcb0c2ae735b3a7df331c9fe4fd0e6efc5475a9453bab524"""
+leroueBytes,2327356
+leroueBytesPerMessage,23.27356
+sourceBytes,13450117
+exact,true
+rows[0].format,"""SBE fixed-width reference"""
+rows[0].bytes,5200000
+rows[0].bytesPerMessage,52.0
+rows[0].exactMessages,100000
+rows[0].leroueSmallerPercent,55.243153846153845
+rows[1].format,"""Protobuf"""
+rows[1].bytes,4097966
+rows[1].bytesPerMessage,40.97966
+rows[1].exactMessages,100000
+rows[1].leroueSmallerPercent,43.207044665573115
+rows[2].format,"""FlatBuffers"""
+rows[2].bytes,8000000
+rows[2].bytesPerMessage,80.0
+rows[2].exactMessages,100000
+rows[2].leroueSmallerPercent,70.90805
+rows[3].format,"""MessagePack compact array"""
+rows[3].bytes,4199734
+rows[3].bytesPerMessage,41.99734
+rows[3].exactMessages,100000
+rows[3].leroueSmallerPercent,44.5832521773998
+libraries.protobuf,"""7.34.0"""
+libraries.flatbuffers,"""25.12.19"""
+libraries.msgpack,"""1.2.4"""
+scope,"""Generated values, actual Leroue engine. All nine fields restored. Shared schema/event and symbol enum maps, fixed eight-decimal scales; no schema assets or transport framing counted for any format. SBE is an explicit little-endian fixed-width layout with its eight-byte message header, not a generated SBE library speed test. Protobuf uses present optional fields; FlatBuffers omits default values; MessagePack uses a compact positional array and shortest integers. No CPU or measured network latency results."""
+transmissionModel,"""payload bytes * 8 / link Gbps = ns; excludes encoding, decoding, packet headers, batching, queues, propagation and network stack"""

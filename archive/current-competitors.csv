@@ -1,0 +1,5 @@
+name,bytes,denseSmallerPct,fastSmallerPct
+JSON + zstd-19,12574223,16.2,11.31
+Parquet + zstd-19,12892714,18.27,13.5
+ClickHouse tuned zstd-19,11663230,9.65,4.38
+JSON + gzip-9,17086220,38.33,34.73

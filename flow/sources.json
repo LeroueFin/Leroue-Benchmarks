@@ -1,0 +1,38 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "date": "2024-01-01",
+    "sourceUrl": "https://data.binance.vision/data/spot/daily/trades/BTCUSDT/BTCUSDT-trades-2024-01-01.zip",
+    "zipSha256": "a312617d895cdae43a58551f05fc9bc6b97285fab2e5d0daf774b4fb61e0a0c0",
+    "csvSha256": "39bccbd4b04080d703947f14876216705720c47cb72cab3e5a75985ea8afc260",
+    "csvBytes": 82411197,
+    "messages": 1114623,
+    "firstTimestampMs": 1704067200000,
+    "lastTimestampMs": 1704153599999,
+    "jsonSha256": "1aa9eb64e10ab6e0391f3f526a13fb4f3ada4a26834aaa2980e98f796a166389"
+  },
+  {
+    "symbol": "LTCUSDT",
+    "date": "2024-01-01",
+    "sourceUrl": "https://data.binance.vision/data/spot/daily/trades/LTCUSDT/LTCUSDT-trades-2024-01-01.zip",
+    "zipSha256": "2f648a6ea388e4b81ae38c6ce4469e8e4288a349837688314a5d50c807eb0e57",
+    "csvSha256": "daab7d630dac86dbe9dcc0ac1e956d49453cdd20c2e6c65440bd63010526d64f",
+    "csvBytes": 4599171,
+    "messages": 65631,
+    "firstTimestampMs": 1704067201643,
+    "lastTimestampMs": 1704153599342,
+    "jsonSha256": "0d89c95d3435202851b6f1efecc42a904fe253d021b1e2db164db4cd217fa547"
+  },
+  {
+    "symbol": "LINKUSDT",
+    "date": "2024-01-01",
+    "sourceUrl": "https://data.binance.vision/data/spot/daily/trades/LINKUSDT/LINKUSDT-trades-2024-01-01.zip",
+    "zipSha256": "ff887de9300277ffa9ae2a1d3febbb30e2d10bd261e873786f914b42147458cf",
+    "csvSha256": "0e76a6d25cb9a89ad0f650fac0d4f8dd7f9b6353f785653192eb99cad2e0fa6e",
+    "csvBytes": 6949695,
+    "messages": 98335,
+    "firstTimestampMs": 1704067200786,
+    "lastTimestampMs": 1704153598359,
+    "jsonSha256": "f37fa003338604f8f742317adc4bfc1735185d4cb5dd238f90adb2a5b122d5d5"
+  }
+]

@@ -1,0 +1,2 @@
+messages,jsonBytes,livePayloadBytes,liveFramedBytes,rawFallback,jsonZstd19Bytes,gzip9Bytes,leroueZstd19Bytes,parquetBytes,clickhousePartBytes,profileBytes,configs[0].level,configs[0].indexed,configs[0].netBytes,configs[1].level,configs[1].indexed,configs[1].netBytes,configs[2].level,configs[2].indexed,configs[2].netBytes,configs[3].level,configs[3].indexed,configs[3].netBytes
+1278589,148939390,32794752,37909108,0,12574223,17086220,15362376,12892714,11663230,292,3,false,13042721,7,false,12858867,19,false,11658207,3,true,16631403

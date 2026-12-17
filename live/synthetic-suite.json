@@ -1,0 +1,104 @@
+{
+  "summary": {
+    "tests": 90,
+    "messagesPerTest": 10000,
+    "totalMessages": 900000,
+    "totalExact": 900000,
+    "seeds": [
+      11,
+      23,
+      37,
+      41,
+      53,
+      67,
+      79,
+      83,
+      97,
+      101
+    ],
+    "engine": "Leroue TypeScript reference (byte-identical to native C)",
+    "feeds": [
+      {
+        "feed": "Binance_A",
+        "tests": 10,
+        "messages": 100000,
+        "exact": 100000,
+        "minPct": 82.69,
+        "maxPct": 82.7,
+        "meanPct": 82.69
+      },
+      {
+        "feed": "Binance_Book",
+        "tests": 10,
+        "messages": 100000,
+        "exact": 100000,
+        "minPct": 76.12,
+        "maxPct": 76.14,
+        "meanPct": 76.13
+      },
+      {
+        "feed": "Binance_Depth",
+        "tests": 10,
+        "messages": 100000,
+        "exact": 100000,
+        "minPct": 72.19,
+        "maxPct": 72.23,
+        "meanPct": 72.21
+      },
+      {
+        "feed": "Coinbase_B",
+        "tests": 10,
+        "messages": 100000,
+        "exact": 100000,
+        "minPct": 80.19,
+        "maxPct": 80.19,
+        "meanPct": 80.19
+      },
+      {
+        "feed": "Coinbase_Ticker",
+        "tests": 10,
+        "messages": 100000,
+        "exact": 100000,
+        "minPct": 87.51,
+        "maxPct": 87.52,
+        "meanPct": 87.51
+      },
+      {
+        "feed": "OANDA_C",
+        "tests": 10,
+        "messages": 100000,
+        "exact": 100000,
+        "minPct": 84.26,
+        "maxPct": 84.26,
+        "meanPct": 84.26
+      },
+      {
+        "feed": "Bybit_Trade",
+        "tests": 10,
+        "messages": 100000,
+        "exact": 100000,
+        "minPct": 81.12,
+        "maxPct": 81.14,
+        "meanPct": 81.13
+      },
+      {
+        "feed": "OKX_Trade",
+        "tests": 10,
+        "messages": 100000,
+        "exact": 100000,
+        "minPct": 86.19,
+        "maxPct": 86.19,
+        "meanPct": 86.19
+      },
+      {
+        "feed": "Alpaca_Trade",
+        "tests": 10,
+        "messages": 100000,
+        "exact": 100000,
+        "minPct": 80.59,
+        "maxPct": 80.61,
+        "meanPct": 80.6
+      }
+    ]
+  }
+}

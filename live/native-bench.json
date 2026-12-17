@@ -1,0 +1,115 @@
+{
+  "cpu_reps": 9,
+  "profiles": [
+    {
+      "id": "Binance_A",
+      "msgs": 100000,
+      "mismatches": 0,
+      "jsonBytes": 13450117,
+      "leroueBytes": 2327356,
+      "jsonReadNs": 184.7,
+      "jsonParseOnlyNs": 80.5,
+      "jsonWriteNs": 283.2,
+      "leroueEncodeNs": 97.1,
+      "leroueDecodeNs": 17.5
+    },
+    {
+      "id": "Binance_Book",
+      "msgs": 100000,
+      "mismatches": 0,
+      "jsonBytes": 10700000,
+      "leroueBytes": 2554636,
+      "jsonReadNs": 146.0,
+      "jsonParseOnlyNs": 57.9,
+      "jsonWriteNs": 240.6,
+      "leroueEncodeNs": 95.3,
+      "leroueDecodeNs": 18.6
+    },
+    {
+      "id": "Binance_Depth",
+      "msgs": 100000,
+      "mismatches": 0,
+      "jsonBytes": 25454496,
+      "leroueBytes": 7071188,
+      "jsonReadNs": 407.3,
+      "jsonParseOnlyNs": 152.7,
+      "jsonWriteNs": 565.7,
+      "leroueEncodeNs": 287.5,
+      "leroueDecodeNs": 70.2
+    },
+    {
+      "id": "Coinbase_B",
+      "msgs": 100000,
+      "mismatches": 0,
+      "jsonBytes": 28550261,
+      "leroueBytes": 5656425,
+      "jsonReadNs": 592.2,
+      "jsonParseOnlyNs": 132.0,
+      "jsonWriteNs": 489.0,
+      "leroueEncodeNs": 109.0,
+      "leroueDecodeNs": 22.0
+    },
+    {
+      "id": "Coinbase_Ticker",
+      "msgs": 100000,
+      "mismatches": 0,
+      "jsonBytes": 40749734,
+      "leroueBytes": 5090509,
+      "jsonReadNs": 426.3,
+      "jsonParseOnlyNs": 189.7,
+      "jsonWriteNs": 601.6,
+      "leroueEncodeNs": 173.8,
+      "leroueDecodeNs": 33.8
+    },
+    {
+      "id": "OANDA_C",
+      "msgs": 100000,
+      "mismatches": 0,
+      "jsonBytes": 34300000,
+      "leroueBytes": 5398635,
+      "jsonReadNs": 389.2,
+      "jsonParseOnlyNs": 197.7,
+      "jsonWriteNs": 555.1,
+      "leroueEncodeNs": 175.6,
+      "leroueDecodeNs": 33.5
+    },
+    {
+      "id": "Bybit_Trade",
+      "msgs": 100000,
+      "mismatches": 0,
+      "jsonBytes": 29137864,
+      "leroueBytes": 5496882,
+      "jsonReadNs": 647.2,
+      "jsonParseOnlyNs": 185.8,
+      "jsonWriteNs": 741.1,
+      "leroueEncodeNs": 149.0,
+      "leroueDecodeNs": 32.4
+    },
+    {
+      "id": "OKX_Trade",
+      "msgs": 100000,
+      "mismatches": 0,
+      "jsonBytes": 18049990,
+      "leroueBytes": 2493130,
+      "jsonReadNs": 211.8,
+      "jsonParseOnlyNs": 99.0,
+      "jsonWriteNs": 462.5,
+      "leroueEncodeNs": 114.2,
+      "leroueDecodeNs": 16.7
+    },
+    {
+      "id": "Alpaca_Trade",
+      "msgs": 100000,
+      "mismatches": 0,
+      "jsonBytes": 12071340,
+      "leroueBytes": 2341137,
+      "jsonReadNs": 217.1,
+      "jsonParseOnlyNs": 87.1,
+      "jsonWriteNs": 353.9,
+      "leroueEncodeNs": 125.9,
+      "leroueDecodeNs": 22.7
+    }
+  ],
+  "cpu": "Intel Xeon Processor @ 2.30GHz (1 core), gcc -O3",
+  "jsonLib": "yyjson 0.10.0"
+}

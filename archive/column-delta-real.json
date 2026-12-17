@@ -1,0 +1,4010 @@
+{
+  "metadata": {
+    "date": "2026-12-01T08:50:19.780Z",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "node": "v22.23.5",
+    "profileBytes": 292,
+    "scope": "Complete real historical day; 10k rolling files, original seven-column adapter and profile unchanged; indexed Fast 1k chunks; no speed claims."
+  },
+  "rows": [
+    {
+      "symbol": "BTCUSDT",
+      "batch": 1,
+      "messages": 10000,
+      "jsonBytes": 1170351,
+      "inputSha256": "cc5e2dce541a7c0a328f80c1dd6369d73834e35e4785d602a4bf3b4867c0a4fc",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 99703,
+          "newBytes": 87206,
+          "savedBytes": 12497,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 98569,
+          "newBytes": 86201,
+          "savedBytes": 12368,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 91215,
+          "newBytes": 82768,
+          "savedBytes": 8447,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93951
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 2,
+      "messages": 10000,
+      "jsonBytes": 1170594,
+      "inputSha256": "b386c8314419910a6404acb5ca1f9b929e7949595f4d828f0884d7e5f12a93e3",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97700,
+          "newBytes": 85491,
+          "savedBytes": 12209,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96510,
+          "newBytes": 84403,
+          "savedBytes": 12107,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89712,
+          "newBytes": 81173,
+          "savedBytes": 8539,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92226
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 3,
+      "messages": 10000,
+      "jsonBytes": 1170224,
+      "inputSha256": "0db6cacfab79b41acade086bdcbfb556d2a81fab5b521d976e0eace7e3ab75ce",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 99337,
+          "newBytes": 87041,
+          "savedBytes": 12296,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 98052,
+          "newBytes": 85954,
+          "savedBytes": 12098,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90664,
+          "newBytes": 82016,
+          "savedBytes": 8648,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93909
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 4,
+      "messages": 10000,
+      "jsonBytes": 1169735,
+      "inputSha256": "ae90735173778a2e70eaed1fecff8797b348337e75acd89f77471d691e6797c8",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 101527,
+          "newBytes": 89100,
+          "savedBytes": 12427,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 100281,
+          "newBytes": 88013,
+          "savedBytes": 12268,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 92375,
+          "newBytes": 83940,
+          "savedBytes": 8435,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 95619
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 5,
+      "messages": 10000,
+      "jsonBytes": 1170092,
+      "inputSha256": "8c40b906761276123751c9782e593ac9fde8296d191bc5dbc07ab2ab1bd4d478",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 99901,
+          "newBytes": 87626,
+          "savedBytes": 12275,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 98580,
+          "newBytes": 86508,
+          "savedBytes": 12072,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 91052,
+          "newBytes": 82295,
+          "savedBytes": 8757,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 94072
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 6,
+      "messages": 10000,
+      "jsonBytes": 1170651,
+      "inputSha256": "8595461b2036338224d4dd0f14b1cfd3b7a613832d2f0fd393e45ac6e81e1490",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 100309,
+          "newBytes": 88059,
+          "savedBytes": 12250,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 98996,
+          "newBytes": 86989,
+          "savedBytes": 12007,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 91639,
+          "newBytes": 82565,
+          "savedBytes": 9074,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 94239
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 7,
+      "messages": 10000,
+      "jsonBytes": 1169432,
+      "inputSha256": "32bceab47e9c57227b500699596bb4ba41d4a5f7740a2c26ee737765f5f31bc7",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 95299,
+          "newBytes": 83451,
+          "savedBytes": 11848,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 94129,
+          "newBytes": 82404,
+          "savedBytes": 11725,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 87363,
+          "newBytes": 78726,
+          "savedBytes": 8637,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 90172
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 8,
+      "messages": 10000,
+      "jsonBytes": 1169034,
+      "inputSha256": "3cd3439569c390415d13f17e4177e86257e32ea9552cef815d2f1ef548ec45af",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 91997,
+          "newBytes": 79670,
+          "savedBytes": 12327,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 90926,
+          "newBytes": 78682,
+          "savedBytes": 12244,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 84198,
+          "newBytes": 75386,
+          "savedBytes": 8812,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 86843
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 9,
+      "messages": 10000,
+      "jsonBytes": 1168991,
+      "inputSha256": "d0abce5a5888ac180365b33069d23e4f5e561cf1f99d80106147e90957be9538",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 92846,
+          "newBytes": 80575,
+          "savedBytes": 12271,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 91419,
+          "newBytes": 79311,
+          "savedBytes": 12108,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 84771,
+          "newBytes": 75903,
+          "savedBytes": 8868,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 87882
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 10,
+      "messages": 10000,
+      "jsonBytes": 1168562,
+      "inputSha256": "72955b2a75831208aae1c76cbab6a21e552297c1def598792ad3e20e4d4dc198",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98375,
+          "newBytes": 86001,
+          "savedBytes": 12374,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97001,
+          "newBytes": 84830,
+          "savedBytes": 12171,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89570,
+          "newBytes": 80712,
+          "savedBytes": 8858,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92885
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 11,
+      "messages": 10000,
+      "jsonBytes": 1168892,
+      "inputSha256": "28d2ce13ae6e0e788da3eaa97f3a272b1e0a9010b1ef9fcd8f43e514a6ff0286",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98126,
+          "newBytes": 85900,
+          "savedBytes": 12226,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96775,
+          "newBytes": 84726,
+          "savedBytes": 12049,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89519,
+          "newBytes": 80601,
+          "savedBytes": 8918,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92037
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 12,
+      "messages": 10000,
+      "jsonBytes": 1169545,
+      "inputSha256": "a8c552dfcd259204300f0eb6a236172c5f83b7426964b81830137e0518c83def",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98974,
+          "newBytes": 86827,
+          "savedBytes": 12147,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97568,
+          "newBytes": 85653,
+          "savedBytes": 11915,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90325,
+          "newBytes": 81262,
+          "savedBytes": 9063,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93319
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 13,
+      "messages": 10000,
+      "jsonBytes": 1168906,
+      "inputSha256": "b5098bd1f95f985dc8487b085726b4b8f828c64c000a415c766a13ce653a5351",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97652,
+          "newBytes": 85358,
+          "savedBytes": 12294,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96298,
+          "newBytes": 84255,
+          "savedBytes": 12043,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89244,
+          "newBytes": 80215,
+          "savedBytes": 9029,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 91563
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 14,
+      "messages": 10000,
+      "jsonBytes": 1168780,
+      "inputSha256": "3fc405761c2c19014dfb7836432c49062414abac7dae48cf45e797de674c666a",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97623,
+          "newBytes": 85249,
+          "savedBytes": 12374,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96242,
+          "newBytes": 84050,
+          "savedBytes": 12192,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 88910,
+          "newBytes": 80024,
+          "savedBytes": 8886,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 91808
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 15,
+      "messages": 10000,
+      "jsonBytes": 1167142,
+      "inputSha256": "6dfe68ef2241e1d2528c9838c4e4bf4afb20fdb299b7d7d388f10d61513884e8",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97487,
+          "newBytes": 85061,
+          "savedBytes": 12426,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96125,
+          "newBytes": 83912,
+          "savedBytes": 12213,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 88271,
+          "newBytes": 79723,
+          "savedBytes": 8548,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92239
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 16,
+      "messages": 10000,
+      "jsonBytes": 1165753,
+      "inputSha256": "acc0ba9abb6f78ebb68440853033c08c93976d81db2bdbaf14d1024bdd5c11cf",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 96919,
+          "newBytes": 84823,
+          "savedBytes": 12096,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 95528,
+          "newBytes": 83544,
+          "savedBytes": 11984,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 88535,
+          "newBytes": 79917,
+          "savedBytes": 8618,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92154
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 17,
+      "messages": 10000,
+      "jsonBytes": 1169991,
+      "inputSha256": "2c88f328e4c823a05d16687b791ca19612710e4246a892b85abf422b82d2646c",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98348,
+          "newBytes": 85964,
+          "savedBytes": 12384,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96896,
+          "newBytes": 84722,
+          "savedBytes": 12174,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89504,
+          "newBytes": 80665,
+          "savedBytes": 8839,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93005
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 18,
+      "messages": 10000,
+      "jsonBytes": 1168107,
+      "inputSha256": "3a0c6e82a0ca9f1ca45a7dec32d2f252eb362ed57b82f2e1720c5828a7ce8f5d",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 96214,
+          "newBytes": 83948,
+          "savedBytes": 12266,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 94746,
+          "newBytes": 82669,
+          "savedBytes": 12077,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 87386,
+          "newBytes": 78641,
+          "savedBytes": 8745,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 90443
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 19,
+      "messages": 10000,
+      "jsonBytes": 1169633,
+      "inputSha256": "c06fd300e469f5dde063a2a0b1dfae5cec0ca39f3fdce382c3d6f1b48f1cb45b",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97930,
+          "newBytes": 85599,
+          "savedBytes": 12331,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96499,
+          "newBytes": 84377,
+          "savedBytes": 12122,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89026,
+          "newBytes": 80290,
+          "savedBytes": 8736,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93375
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 20,
+      "messages": 10000,
+      "jsonBytes": 1169400,
+      "inputSha256": "3af803c0317251bd744a74a33a79bd3e28e2ebf1431deb3fae74250a4912969b",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97850,
+          "newBytes": 85683,
+          "savedBytes": 12167,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96572,
+          "newBytes": 84619,
+          "savedBytes": 11953,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89115,
+          "newBytes": 80028,
+          "savedBytes": 9087,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92597
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 21,
+      "messages": 10000,
+      "jsonBytes": 1169522,
+      "inputSha256": "614745bb70b47ea9652d86f49b1b462ceb7b8964811708cbd64f4713f21fc8ed",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 94254,
+          "newBytes": 82045,
+          "savedBytes": 12209,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 92940,
+          "newBytes": 80914,
+          "savedBytes": 12026,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 86191,
+          "newBytes": 77135,
+          "savedBytes": 9056,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 88790
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 22,
+      "messages": 10000,
+      "jsonBytes": 1170004,
+      "inputSha256": "6b0085a66c2871111a5ed9c8e9ebc176975aa3525c9ef24961bfeb31aca1b6f8",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 99426,
+          "newBytes": 87204,
+          "savedBytes": 12222,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 98092,
+          "newBytes": 86127,
+          "savedBytes": 11965,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90709,
+          "newBytes": 81584,
+          "savedBytes": 9125,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93533
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 23,
+      "messages": 10000,
+      "jsonBytes": 1168443,
+      "inputSha256": "6da3e3b35330636d13f42ae3032bdbd75300b407ac020a626951be76732f3650",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 100069,
+          "newBytes": 87778,
+          "savedBytes": 12291,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 98828,
+          "newBytes": 86736,
+          "savedBytes": 12092,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 91022,
+          "newBytes": 82177,
+          "savedBytes": 8845,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 94619
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 24,
+      "messages": 10000,
+      "jsonBytes": 1169455,
+      "inputSha256": "3b2f698b47194f22f5585af69fd7b5a1fa51df611d4efcc0fb66c46d296160c4",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 100032,
+          "newBytes": 87779,
+          "savedBytes": 12253,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 98758,
+          "newBytes": 86723,
+          "savedBytes": 12035,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 91428,
+          "newBytes": 82497,
+          "savedBytes": 8931,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 94078
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 25,
+      "messages": 10000,
+      "jsonBytes": 1169896,
+      "inputSha256": "30b551b2c679b6284e23b8d8d420d0196c4257b803be8d251d5d0b79c8f2e92f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97979,
+          "newBytes": 86076,
+          "savedBytes": 11903,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96526,
+          "newBytes": 84872,
+          "savedBytes": 11654,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89687,
+          "newBytes": 80532,
+          "savedBytes": 9155,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92956
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 26,
+      "messages": 10000,
+      "jsonBytes": 1164071,
+      "inputSha256": "b6170a3d079ae29de63abdfe1171f90c79165396235ac21afcf14988222ecc94",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 75745,
+          "newBytes": 63826,
+          "savedBytes": 11919,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 74444,
+          "newBytes": 62607,
+          "savedBytes": 11837,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 69511,
+          "newBytes": 58714,
+          "savedBytes": 10797,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 72364
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 27,
+      "messages": 10000,
+      "jsonBytes": 1168867,
+      "inputSha256": "2689779d7a06084bdb2c8e926ae5a0ee56f7bc6f31ebf7f8dbdd62ad7633d432",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 96945,
+          "newBytes": 84575,
+          "savedBytes": 12370,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 95480,
+          "newBytes": 83286,
+          "savedBytes": 12194,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 87623,
+          "newBytes": 78790,
+          "savedBytes": 8833,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 91222
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 28,
+      "messages": 10000,
+      "jsonBytes": 1169482,
+      "inputSha256": "872a848dc8c82ccf285f908093f55ba0b6d44acbc10398323b22d7dd6619a8ec",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97432,
+          "newBytes": 85134,
+          "savedBytes": 12298,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96069,
+          "newBytes": 84002,
+          "savedBytes": 12067,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 88919,
+          "newBytes": 80118,
+          "savedBytes": 8801,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92050
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 29,
+      "messages": 10000,
+      "jsonBytes": 1169127,
+      "inputSha256": "3a01121c2ab0be0e01955be8fdf804c96bd50bf5232ee60dbb162b769fae3ae3",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98480,
+          "newBytes": 86245,
+          "savedBytes": 12235,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97151,
+          "newBytes": 85145,
+          "savedBytes": 12006,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89934,
+          "newBytes": 80647,
+          "savedBytes": 9287,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93104
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 30,
+      "messages": 10000,
+      "jsonBytes": 1168942,
+      "inputSha256": "0fb97f3a6c0d87bb834c04d7b6760d3491712de7e43cdcc0c8fbf2a4e5456161",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 99669,
+          "newBytes": 87419,
+          "savedBytes": 12250,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 98295,
+          "newBytes": 86293,
+          "savedBytes": 12002,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90658,
+          "newBytes": 81605,
+          "savedBytes": 9053,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93219
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 31,
+      "messages": 10000,
+      "jsonBytes": 1168476,
+      "inputSha256": "befe541543a8ffb173783329e45c3be9a5745edd011f00d77a1a44a8b383a3e3",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98592,
+          "newBytes": 86440,
+          "savedBytes": 12152,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97237,
+          "newBytes": 85347,
+          "savedBytes": 11890,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89767,
+          "newBytes": 80530,
+          "savedBytes": 9237,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92705
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 32,
+      "messages": 10000,
+      "jsonBytes": 1168706,
+      "inputSha256": "70920ae439b9d7666aa61ed57232907442515f1d4d326bb3f3e6755f909c13da",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98470,
+          "newBytes": 86201,
+          "savedBytes": 12269,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97187,
+          "newBytes": 85161,
+          "savedBytes": 12026,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89215,
+          "newBytes": 80362,
+          "savedBytes": 8853,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92623
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 33,
+      "messages": 10000,
+      "jsonBytes": 1168960,
+      "inputSha256": "493346ebd169610562649db6940a611134ae3da5bd5fbc7644c73db4d976a96b",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98426,
+          "newBytes": 86093,
+          "savedBytes": 12333,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96964,
+          "newBytes": 84813,
+          "savedBytes": 12151,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89085,
+          "newBytes": 80333,
+          "savedBytes": 8752,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92069
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 34,
+      "messages": 10000,
+      "jsonBytes": 1167379,
+      "inputSha256": "f08efa497ca584cf216ceab021f43a66bfa603515539134b527d9c57b182c304",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 90159,
+          "newBytes": 78377,
+          "savedBytes": 11782,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 88737,
+          "newBytes": 77063,
+          "savedBytes": 11674,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 83000,
+          "newBytes": 73784,
+          "savedBytes": 9216,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 84994
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 35,
+      "messages": 10000,
+      "jsonBytes": 1167494,
+      "inputSha256": "4059d2612dc5a6e7ac0bfc736c9fa8c70f154fdefbc77bf3d9a7beb7b26885f0",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 92840,
+          "newBytes": 80617,
+          "savedBytes": 12223,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 91253,
+          "newBytes": 79195,
+          "savedBytes": 12058,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 85041,
+          "newBytes": 75639,
+          "savedBytes": 9402,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 87515
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 36,
+      "messages": 10000,
+      "jsonBytes": 1167990,
+      "inputSha256": "efd0656537de3d9d30b9a04958eabc0157f17f35bb3ae257fbc616f837f9fd40",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97071,
+          "newBytes": 84829,
+          "savedBytes": 12242,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 95728,
+          "newBytes": 83658,
+          "savedBytes": 12070,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 88503,
+          "newBytes": 79461,
+          "savedBytes": 9042,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 91780
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 37,
+      "messages": 10000,
+      "jsonBytes": 1170019,
+      "inputSha256": "7c2700eec9a34fa3e152b8893e5f0b32545898059a9bc0ce7ee757c202f00e98",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97245,
+          "newBytes": 85082,
+          "savedBytes": 12163,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 95917,
+          "newBytes": 83962,
+          "savedBytes": 11955,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 88786,
+          "newBytes": 80119,
+          "savedBytes": 8667,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 91212
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 38,
+      "messages": 10000,
+      "jsonBytes": 1170286,
+      "inputSha256": "d1e17b9fc0b3a564435682c857d8baa32eb2ea713939e88fa4bf26cbac3ca01a",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98802,
+          "newBytes": 86741,
+          "savedBytes": 12061,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97579,
+          "newBytes": 85709,
+          "savedBytes": 11870,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90401,
+          "newBytes": 81520,
+          "savedBytes": 8881,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93096
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 39,
+      "messages": 10000,
+      "jsonBytes": 1170462,
+      "inputSha256": "31c28b6ea3a23004f868bb9ee3b9f17b5e100e0f06a33eaf596d8fb9ab3a9f7b",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 101855,
+          "newBytes": 89587,
+          "savedBytes": 12268,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 100677,
+          "newBytes": 88563,
+          "savedBytes": 12114,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 93495,
+          "newBytes": 84460,
+          "savedBytes": 9035,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 95739
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 40,
+      "messages": 10000,
+      "jsonBytes": 1171121,
+      "inputSha256": "e04f817028ccbd95527d0d4b50a306568f6a82ed30e874bcd909206859bd87a0",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 100798,
+          "newBytes": 88518,
+          "savedBytes": 12280,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 99405,
+          "newBytes": 87380,
+          "savedBytes": 12025,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 92443,
+          "newBytes": 83140,
+          "savedBytes": 9303,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 94754
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 41,
+      "messages": 10000,
+      "jsonBytes": 1166122,
+      "inputSha256": "0fb15c78a7f84510d8ba953c2170904823046da002a15f635ff4cd8c52b13e99",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 83559,
+          "newBytes": 71600,
+          "savedBytes": 11959,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 82130,
+          "newBytes": 70289,
+          "savedBytes": 11841,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 76150,
+          "newBytes": 67056,
+          "savedBytes": 9094,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 78291
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 42,
+      "messages": 10000,
+      "jsonBytes": 1170300,
+      "inputSha256": "8fdecb606f3efabe28f3149f1078f151a2a802b1a96e88136ba99b775cdc8ff3",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 99787,
+          "newBytes": 87451,
+          "savedBytes": 12336,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 98429,
+          "newBytes": 86317,
+          "savedBytes": 12112,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 91819,
+          "newBytes": 82720,
+          "savedBytes": 9099,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93323
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 43,
+      "messages": 10000,
+      "jsonBytes": 1170088,
+      "inputSha256": "3e3f81c02a31e66f8a0bb971dbe0356c2df148046b048f4b05c3e1f6b8650a51",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 101156,
+          "newBytes": 88912,
+          "savedBytes": 12244,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 99522,
+          "newBytes": 87887,
+          "savedBytes": 11635,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 92620,
+          "newBytes": 83580,
+          "savedBytes": 9040,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 94963
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 44,
+      "messages": 10000,
+      "jsonBytes": 1168133,
+      "inputSha256": "eb74d6b4f9fff0a5ac04136ea4e514f8693b113be23e084d5c378f0b64c725a6",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 96787,
+          "newBytes": 84516,
+          "savedBytes": 12271,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 95509,
+          "newBytes": 83450,
+          "savedBytes": 12059,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 88815,
+          "newBytes": 79435,
+          "savedBytes": 9380,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 90989
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 45,
+      "messages": 10000,
+      "jsonBytes": 1169013,
+      "inputSha256": "609ae5ee5a007d9bfa97fbb448dc8f3b118fd086ed1307031e0589f46ebbc9b8",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98611,
+          "newBytes": 86328,
+          "savedBytes": 12283,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97285,
+          "newBytes": 85253,
+          "savedBytes": 12032,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89561,
+          "newBytes": 80675,
+          "savedBytes": 8886,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92753
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 46,
+      "messages": 10000,
+      "jsonBytes": 1170240,
+      "inputSha256": "efdfefe5ada72a1cd547b2c64a3bbde9cc4e130a400f74c4f374f7963877a4a8",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 101586,
+          "newBytes": 89273,
+          "savedBytes": 12313,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 100407,
+          "newBytes": 88286,
+          "savedBytes": 12121,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 93175,
+          "newBytes": 84119,
+          "savedBytes": 9056,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 96071
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 47,
+      "messages": 10000,
+      "jsonBytes": 1168038,
+      "inputSha256": "6e3086076b50b473eec403a3f4d95c7aeedb17e8d71f9ad4bf30bfacc47518b1",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 99423,
+          "newBytes": 87027,
+          "savedBytes": 12396,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 98188,
+          "newBytes": 86006,
+          "savedBytes": 12182,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90469,
+          "newBytes": 81512,
+          "savedBytes": 8957,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93622
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 48,
+      "messages": 10000,
+      "jsonBytes": 1169618,
+      "inputSha256": "7d431859dbb0153c29e953b1bc2a59e46971f3646b51d049a3ebfce6943af792",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 99165,
+          "newBytes": 86996,
+          "savedBytes": 12169,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97853,
+          "newBytes": 85962,
+          "savedBytes": 11891,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90394,
+          "newBytes": 81237,
+          "savedBytes": 9157,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93270
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 49,
+      "messages": 10000,
+      "jsonBytes": 1169027,
+      "inputSha256": "11ed5c8d9f8a5d5e488215db716cb1a3ac478dd7102a4407eb03bccba2480be6",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 99580,
+          "newBytes": 87416,
+          "savedBytes": 12164,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 98274,
+          "newBytes": 86336,
+          "savedBytes": 11938,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90520,
+          "newBytes": 81842,
+          "savedBytes": 8678,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93272
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 50,
+      "messages": 10000,
+      "jsonBytes": 1168835,
+      "inputSha256": "e647911b360520259e13f2e77ffc1fe0b19cae65cf04316559a54a44d0e42e2f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 101544,
+          "newBytes": 89240,
+          "savedBytes": 12304,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 100186,
+          "newBytes": 88157,
+          "savedBytes": 12029,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 92327,
+          "newBytes": 83487,
+          "savedBytes": 8840,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 95102
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 51,
+      "messages": 10000,
+      "jsonBytes": 1168810,
+      "inputSha256": "677a5371e93efad3b3d645f5de6b5a28a2ad0ef957cc7b4e521d538bc4e5a88f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 100074,
+          "newBytes": 87746,
+          "savedBytes": 12328,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 98709,
+          "newBytes": 86623,
+          "savedBytes": 12086,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90901,
+          "newBytes": 82179,
+          "savedBytes": 8722,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 94306
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 52,
+      "messages": 10000,
+      "jsonBytes": 1169719,
+      "inputSha256": "2ba2fc2cc410312f46166a2f9f78fa842bc268eb4302fd1790becd06d8c28c2c",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 99095,
+          "newBytes": 87037,
+          "savedBytes": 12058,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97709,
+          "newBytes": 85871,
+          "savedBytes": 11838,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90492,
+          "newBytes": 81629,
+          "savedBytes": 8863,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93629
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 53,
+      "messages": 10000,
+      "jsonBytes": 1169482,
+      "inputSha256": "fd5aea7b390750f8b8011d699abee6bee65b9c09c1402546b8a648d512348df1",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98976,
+          "newBytes": 86638,
+          "savedBytes": 12338,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97710,
+          "newBytes": 85579,
+          "savedBytes": 12131,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90348,
+          "newBytes": 81028,
+          "savedBytes": 9320,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 94105
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 54,
+      "messages": 10000,
+      "jsonBytes": 1170554,
+      "inputSha256": "11005402ab9d07925f11304fcc9f1451107725c66a3250e14db78d0bd950b3f6",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 101893,
+          "newBytes": 89650,
+          "savedBytes": 12243,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 100627,
+          "newBytes": 88611,
+          "savedBytes": 12016,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 93276,
+          "newBytes": 84091,
+          "savedBytes": 9185,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 95486
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 55,
+      "messages": 10000,
+      "jsonBytes": 1170301,
+      "inputSha256": "924e56abeaea96f1a45665726f9a5e559d6dfbb35b30dd7fbac11b9c7db09f33",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 101981,
+          "newBytes": 89697,
+          "savedBytes": 12284,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 100708,
+          "newBytes": 88666,
+          "savedBytes": 12042,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 92872,
+          "newBytes": 83967,
+          "savedBytes": 8905,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 95573
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 56,
+      "messages": 10000,
+      "jsonBytes": 1170086,
+      "inputSha256": "bcdf0d8b9325e136236407ce11703ba040eb26828737bf4862a6f5882530e196",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98664,
+          "newBytes": 86255,
+          "savedBytes": 12409,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97447,
+          "newBytes": 85159,
+          "savedBytes": 12288,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90095,
+          "newBytes": 81612,
+          "savedBytes": 8483,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93029
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 57,
+      "messages": 10000,
+      "jsonBytes": 1165564,
+      "inputSha256": "7b5f44225df049d151cefb683ec4f1d66660649b2fb50e8de776b5bf3eceab67",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 83370,
+          "newBytes": 71309,
+          "savedBytes": 12061,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 82118,
+          "newBytes": 70140,
+          "savedBytes": 11978,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 75504,
+          "newBytes": 66320,
+          "savedBytes": 9184,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 78589
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 58,
+      "messages": 10000,
+      "jsonBytes": 1169201,
+      "inputSha256": "d4f7a9fd4aac0e8084ab7c8ff0c41eee2b550ee93ac58b011923e1b32764308a",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 95741,
+          "newBytes": 87944,
+          "savedBytes": 7797,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 94348,
+          "newBytes": 86805,
+          "savedBytes": 7543,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 87412,
+          "newBytes": 83496,
+          "savedBytes": 3916,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 91701
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 59,
+      "messages": 10000,
+      "jsonBytes": 1170666,
+      "inputSha256": "40e102c8e3a28dead05779f34bb1d0e259ee2904205116020d3547969db10517",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98916,
+          "newBytes": 86640,
+          "savedBytes": 12276,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97527,
+          "newBytes": 85472,
+          "savedBytes": 12055,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90698,
+          "newBytes": 81579,
+          "savedBytes": 9119,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93515
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 60,
+      "messages": 10000,
+      "jsonBytes": 1168184,
+      "inputSha256": "40b6a4dfbe26f383335a962264657d16b1b9442697d16af3b90613e3d6b0d4fb",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98094,
+          "newBytes": 85730,
+          "savedBytes": 12364,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96806,
+          "newBytes": 84615,
+          "savedBytes": 12191,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89683,
+          "newBytes": 80945,
+          "savedBytes": 8738,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92370
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 61,
+      "messages": 10000,
+      "jsonBytes": 1169320,
+      "inputSha256": "42a12290a31212ec84e813c48ec92fc6eca99a3e1e9865da9df3535c3cd56b1c",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98433,
+          "newBytes": 86087,
+          "savedBytes": 12346,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96802,
+          "newBytes": 84918,
+          "savedBytes": 11884,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89447,
+          "newBytes": 80777,
+          "savedBytes": 8670,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93132
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 62,
+      "messages": 10000,
+      "jsonBytes": 1169720,
+      "inputSha256": "30821321a0175098e24ccb109bd8c0c2a5db1958659a3bac1b3260a3e84f86f2",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 101504,
+          "newBytes": 89205,
+          "savedBytes": 12299,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 100227,
+          "newBytes": 88164,
+          "savedBytes": 12063,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 92988,
+          "newBytes": 83823,
+          "savedBytes": 9165,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 95862
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 63,
+      "messages": 10000,
+      "jsonBytes": 1170629,
+      "inputSha256": "7790f29cb20ee9185d897979f2a968a78be6836a9f8286ab9069481056eb0663",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 100646,
+          "newBytes": 88342,
+          "savedBytes": 12304,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 99344,
+          "newBytes": 87342,
+          "savedBytes": 12002,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 92157,
+          "newBytes": 83130,
+          "savedBytes": 9027,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 95041
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 64,
+      "messages": 10000,
+      "jsonBytes": 1169468,
+      "inputSha256": "e3fd3da67680638e6d722d4fabce23b919a63c8961ba98d028d4775b6fc05533",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98731,
+          "newBytes": 86395,
+          "savedBytes": 12336,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97383,
+          "newBytes": 85307,
+          "savedBytes": 12076,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89967,
+          "newBytes": 81107,
+          "savedBytes": 8860,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93064
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 65,
+      "messages": 10000,
+      "jsonBytes": 1169788,
+      "inputSha256": "8f44a94002b9931022c716501906fc35e3de31d9303fded5487c16f6d5c24e0c",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 100567,
+          "newBytes": 88240,
+          "savedBytes": 12327,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 99208,
+          "newBytes": 87133,
+          "savedBytes": 12075,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 91697,
+          "newBytes": 82623,
+          "savedBytes": 9074,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 94736
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 66,
+      "messages": 10000,
+      "jsonBytes": 1167448,
+      "inputSha256": "e7517dcce9003bfe68e7225db7c3a0016dd1e6dd27f59c7e6099ece936ded987",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 86713,
+          "newBytes": 75037,
+          "savedBytes": 11676,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 85408,
+          "newBytes": 73812,
+          "savedBytes": 11596,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 80197,
+          "newBytes": 70772,
+          "savedBytes": 9425,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 81833
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 67,
+      "messages": 10000,
+      "jsonBytes": 1167367,
+      "inputSha256": "2526347d6b20c9c1c9635d7fbfddea249abef7afba800745a1c5b2e6e6bd38c8",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 90471,
+          "newBytes": 78307,
+          "savedBytes": 12164,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 89209,
+          "newBytes": 77144,
+          "savedBytes": 12065,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 82817,
+          "newBytes": 73949,
+          "savedBytes": 8868,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 85475
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 68,
+      "messages": 10000,
+      "jsonBytes": 1170211,
+      "inputSha256": "2f32cc2ba990db276dd0064b2071dafd4863e13cb75e8581a4eaf8d55ccfd082",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 94677,
+          "newBytes": 82404,
+          "savedBytes": 12273,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 93562,
+          "newBytes": 81426,
+          "savedBytes": 12136,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 87392,
+          "newBytes": 78279,
+          "savedBytes": 9113,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 88769
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 69,
+      "messages": 10000,
+      "jsonBytes": 1169715,
+      "inputSha256": "71072fb93354f781f785f917944662bbb465c0423148f00ae80e2bc88b89a891",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 96030,
+          "newBytes": 83583,
+          "savedBytes": 12447,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 94806,
+          "newBytes": 82506,
+          "savedBytes": 12300,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 87996,
+          "newBytes": 79287,
+          "savedBytes": 8709,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 90091
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 70,
+      "messages": 10000,
+      "jsonBytes": 1167350,
+      "inputSha256": "a56ac139198800603485a1abb322c2f5c428b90811a55056c778498a17c6b16f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 94090,
+          "newBytes": 81800,
+          "savedBytes": 12290,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 92340,
+          "newBytes": 80390,
+          "savedBytes": 11950,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 85964,
+          "newBytes": 77044,
+          "savedBytes": 8920,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 89409
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 71,
+      "messages": 10000,
+      "jsonBytes": 1168070,
+      "inputSha256": "119f8ea468485e3681696cfb855acdda1a2482aa2500e0e0fe3173c69ce8f69e",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 91274,
+          "newBytes": 79080,
+          "savedBytes": 12194,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 89874,
+          "newBytes": 77817,
+          "savedBytes": 12057,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 83995,
+          "newBytes": 74768,
+          "savedBytes": 9227,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 86534
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 72,
+      "messages": 10000,
+      "jsonBytes": 1168944,
+      "inputSha256": "2f08950c25d5818dee11560b51dbea0f5bdebdff582b68225060cc81392df88e",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 95510,
+          "newBytes": 83296,
+          "savedBytes": 12214,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 94127,
+          "newBytes": 82064,
+          "savedBytes": 12063,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 87490,
+          "newBytes": 78480,
+          "savedBytes": 9010,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 90378
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 73,
+      "messages": 10000,
+      "jsonBytes": 1171748,
+      "inputSha256": "76007a91dc486787f5235c69a6efd8770c9e4bcef71044723402d68b2ddf3436",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 101032,
+          "newBytes": 88705,
+          "savedBytes": 12327,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 99764,
+          "newBytes": 87611,
+          "savedBytes": 12153,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 92779,
+          "newBytes": 83936,
+          "savedBytes": 8843,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 95700
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 74,
+      "messages": 10000,
+      "jsonBytes": 1170366,
+      "inputSha256": "e7ecbd91adae4ea99f6fd2a13d4a50961d713d5852a5f9e0af83f7a819fa9cd9",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 99386,
+          "newBytes": 87036,
+          "savedBytes": 12350,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97872,
+          "newBytes": 85916,
+          "savedBytes": 11956,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 91064,
+          "newBytes": 82135,
+          "savedBytes": 8929,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 94060
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 75,
+      "messages": 10000,
+      "jsonBytes": 1170734,
+      "inputSha256": "4d68bfcc34112283b5f49bd6177c5c0d89362fbeff9481d88972e05f2092334f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97935,
+          "newBytes": 86210,
+          "savedBytes": 11725,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96642,
+          "newBytes": 85125,
+          "savedBytes": 11517,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90605,
+          "newBytes": 81381,
+          "savedBytes": 9224,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93031
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 76,
+      "messages": 10000,
+      "jsonBytes": 1169436,
+      "inputSha256": "bf22b9b209f88166750528239dd51d7fc0c3913991732e0c23e45fef3bb4520c",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98100,
+          "newBytes": 85803,
+          "savedBytes": 12297,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96698,
+          "newBytes": 84654,
+          "savedBytes": 12044,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89777,
+          "newBytes": 80755,
+          "savedBytes": 9022,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92124
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 77,
+      "messages": 10000,
+      "jsonBytes": 1170635,
+      "inputSha256": "463fc645f8d70d9105c76e41e3598a88c139dde7febbd1e2ee3e9319415dff69",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97401,
+          "newBytes": 84958,
+          "savedBytes": 12443,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96193,
+          "newBytes": 83928,
+          "savedBytes": 12265,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89196,
+          "newBytes": 80571,
+          "savedBytes": 8625,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 91893
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 78,
+      "messages": 10000,
+      "jsonBytes": 1169065,
+      "inputSha256": "402c6dfc95d988d73efa8bb4ec53c6affb6ba8abc744ac4caaae94b2a95afd1c",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 93011,
+          "newBytes": 80709,
+          "savedBytes": 12302,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 91568,
+          "newBytes": 79308,
+          "savedBytes": 12260,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 85036,
+          "newBytes": 76175,
+          "savedBytes": 8861,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 87036
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 79,
+      "messages": 10000,
+      "jsonBytes": 1170100,
+      "inputSha256": "206d7ee6c9e334ac2a8f5d4eb4ee59cf92b38463aa753322384f5d6c725754bb",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97058,
+          "newBytes": 84591,
+          "savedBytes": 12467,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 95562,
+          "newBytes": 83420,
+          "savedBytes": 12142,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89077,
+          "newBytes": 80293,
+          "savedBytes": 8784,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92348
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 80,
+      "messages": 10000,
+      "jsonBytes": 1169456,
+      "inputSha256": "9a55af36f6704dd2a2e3e07c89a3f5ec03823a1e4152793c9a4467e7456d2dab",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97021,
+          "newBytes": 88728,
+          "savedBytes": 8293,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 95723,
+          "newBytes": 87723,
+          "savedBytes": 8000,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 88556,
+          "newBytes": 84449,
+          "savedBytes": 4107,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92326
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 81,
+      "messages": 10000,
+      "jsonBytes": 1170958,
+      "inputSha256": "cb76d01f6583df9bb9278c27f761678087b86760a44c79e1bf61f93e63dafcf8",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97296,
+          "newBytes": 85036,
+          "savedBytes": 12260,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96046,
+          "newBytes": 83910,
+          "savedBytes": 12136,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89708,
+          "newBytes": 80751,
+          "savedBytes": 8957,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92003
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 82,
+      "messages": 10000,
+      "jsonBytes": 1169630,
+      "inputSha256": "09216536a8824fe29dc687bd4d2978263adae80d1c186035e4a4ab6f66512c7f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 96745,
+          "newBytes": 84392,
+          "savedBytes": 12353,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 95431,
+          "newBytes": 83225,
+          "savedBytes": 12206,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 88420,
+          "newBytes": 79818,
+          "savedBytes": 8602,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 91863
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 83,
+      "messages": 10000,
+      "jsonBytes": 1171099,
+      "inputSha256": "e18242eccbcb78ddce9d94498893b137316900ae17423322138f5be87d5cb17b",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97169,
+          "newBytes": 84760,
+          "savedBytes": 12409,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96003,
+          "newBytes": 83753,
+          "savedBytes": 12250,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89423,
+          "newBytes": 80699,
+          "savedBytes": 8724,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92282
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 84,
+      "messages": 10000,
+      "jsonBytes": 1170149,
+      "inputSha256": "736242509edcd94df3652cc3b2e78684f0b1602e47be01f008fa3a412ec6325f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97537,
+          "newBytes": 85729,
+          "savedBytes": 11808,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96260,
+          "newBytes": 84555,
+          "savedBytes": 11705,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90334,
+          "newBytes": 81423,
+          "savedBytes": 8911,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93553
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 85,
+      "messages": 10000,
+      "jsonBytes": 1170431,
+      "inputSha256": "92c15215bf4b1a81209b3b2fc81d0b857e809d6a7639115404ff6f8a9076bfdd",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 95391,
+          "newBytes": 83078,
+          "savedBytes": 12313,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 94139,
+          "newBytes": 81969,
+          "savedBytes": 12170,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 87661,
+          "newBytes": 78910,
+          "savedBytes": 8751,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 89854
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 86,
+      "messages": 10000,
+      "jsonBytes": 1169659,
+      "inputSha256": "abb2dc1512a2528465e5d9e24f15eddff1ecb0be21396d09e08f64128f3e2f51",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 96277,
+          "newBytes": 84066,
+          "savedBytes": 12211,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 95011,
+          "newBytes": 82825,
+          "savedBytes": 12186,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 88411,
+          "newBytes": 79714,
+          "savedBytes": 8697,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 91580
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 87,
+      "messages": 10000,
+      "jsonBytes": 1168702,
+      "inputSha256": "c63b2d355f3615dd6cc0c24ceeb6fcfeda4a3bc6f6819d56a37d04dc7e88edc8",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 92927,
+          "newBytes": 80524,
+          "savedBytes": 12403,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 91529,
+          "newBytes": 79272,
+          "savedBytes": 12257,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 85028,
+          "newBytes": 76277,
+          "savedBytes": 8751,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 88630
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 88,
+      "messages": 10000,
+      "jsonBytes": 1169981,
+      "inputSha256": "78cb9a9456e703734814a1e8ec931b194477a9bb27e6f1a99e01fc41ce7318a0",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97870,
+          "newBytes": 85569,
+          "savedBytes": 12301,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96398,
+          "newBytes": 84366,
+          "savedBytes": 12032,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89371,
+          "newBytes": 80900,
+          "savedBytes": 8471,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92960
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 89,
+      "messages": 10000,
+      "jsonBytes": 1169914,
+      "inputSha256": "3714c031df9994552cef4e44f5d921e05be39046d3aa9c1c35a06d051dc2a7a8",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98846,
+          "newBytes": 86517,
+          "savedBytes": 12329,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97585,
+          "newBytes": 85406,
+          "savedBytes": 12179,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90519,
+          "newBytes": 81751,
+          "savedBytes": 8768,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 94610
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 90,
+      "messages": 10000,
+      "jsonBytes": 1171051,
+      "inputSha256": "f3322ba7758fd4f8c4eb4cbd05a381e0ca337a2882a951c8b59a30b70c08214f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 99417,
+          "newBytes": 86670,
+          "savedBytes": 12747,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 98299,
+          "newBytes": 85637,
+          "savedBytes": 12662,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90907,
+          "newBytes": 82442,
+          "savedBytes": 8465,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93675
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 91,
+      "messages": 10000,
+      "jsonBytes": 1169082,
+      "inputSha256": "1cd23a548fdcfeb22e2227ede0eca1ef6ad32161c46c0dada06eaa3821ba8daa",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 99882,
+          "newBytes": 87543,
+          "savedBytes": 12339,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 98507,
+          "newBytes": 86352,
+          "savedBytes": 12155,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 91348,
+          "newBytes": 82647,
+          "savedBytes": 8701,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 94000
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 92,
+      "messages": 10000,
+      "jsonBytes": 1171054,
+      "inputSha256": "de18c022dd78c7053c66ae83bc463ded10f794daa9487046222f85ecd1f5bbda",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98459,
+          "newBytes": 86131,
+          "savedBytes": 12328,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97048,
+          "newBytes": 84944,
+          "savedBytes": 12104,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90460,
+          "newBytes": 81579,
+          "savedBytes": 8881,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92916
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 93,
+      "messages": 10000,
+      "jsonBytes": 1169368,
+      "inputSha256": "c7e162f54c7a15b040a39c1cdd156324ec21750a849ca358896168e824a947f4",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97616,
+          "newBytes": 85777,
+          "savedBytes": 11839,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96310,
+          "newBytes": 84628,
+          "savedBytes": 11682,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89800,
+          "newBytes": 80888,
+          "savedBytes": 8912,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92064
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 94,
+      "messages": 10000,
+      "jsonBytes": 1167967,
+      "inputSha256": "8a6e0c8cea6b916bc4e3e7523c711748c39f60b9f66753ae1f146651dc856c16",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98501,
+          "newBytes": 86168,
+          "savedBytes": 12333,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97003,
+          "newBytes": 84873,
+          "savedBytes": 12130,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89870,
+          "newBytes": 81293,
+          "savedBytes": 8577,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92224
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 95,
+      "messages": 10000,
+      "jsonBytes": 1167792,
+      "inputSha256": "78832aa785797530df13fea46c2ecd1c52c4e4a23a860b0faf736a2abf38b175",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 95975,
+          "newBytes": 87822,
+          "savedBytes": 8153,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 94745,
+          "newBytes": 86721,
+          "savedBytes": 8024,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 88056,
+          "newBytes": 83760,
+          "savedBytes": 4296,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92275
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 96,
+      "messages": 10000,
+      "jsonBytes": 1170099,
+      "inputSha256": "92945e8cdda54844d64f9eaa6ec5a47069db88d7a1012fe3e17cec4404690c92",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98265,
+          "newBytes": 85995,
+          "savedBytes": 12270,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96786,
+          "newBytes": 84782,
+          "savedBytes": 12004,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89862,
+          "newBytes": 81164,
+          "savedBytes": 8698,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93024
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 97,
+      "messages": 10000,
+      "jsonBytes": 1169190,
+      "inputSha256": "b3d81b3bd7c5a7f4e30bef95faf50456bb33e9c0a6c4c1bde631c1978f878a0f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98134,
+          "newBytes": 85966,
+          "savedBytes": 12168,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96837,
+          "newBytes": 84836,
+          "savedBytes": 12001,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90141,
+          "newBytes": 81129,
+          "savedBytes": 9012,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92864
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 98,
+      "messages": 10000,
+      "jsonBytes": 1167321,
+      "inputSha256": "88e5d1de0f421ca656bb25cae2e03839a5d8866aba0162bd21197fafc5082751",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 99215,
+          "newBytes": 86666,
+          "savedBytes": 12549,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97931,
+          "newBytes": 85546,
+          "savedBytes": 12385,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 90405,
+          "newBytes": 82105,
+          "savedBytes": 8300,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93827
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 99,
+      "messages": 10000,
+      "jsonBytes": 1168510,
+      "inputSha256": "903d4788ca82e4e405d8b36a425702d60becf98470bd3356d2b4431896a3c9ed",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 95633,
+          "newBytes": 83172,
+          "savedBytes": 12461,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 93910,
+          "newBytes": 81706,
+          "savedBytes": 12204,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 86986,
+          "newBytes": 78226,
+          "savedBytes": 8760,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92644
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 100,
+      "messages": 10000,
+      "jsonBytes": 1168873,
+      "inputSha256": "a70b9326988f10f83f6eaf500be52428d95d8f2ce950b04db7b9b029563ac03f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 100997,
+          "newBytes": 88630,
+          "savedBytes": 12367,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 99493,
+          "newBytes": 87426,
+          "savedBytes": 12067,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 92625,
+          "newBytes": 83801,
+          "savedBytes": 8824,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 95367
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 101,
+      "messages": 10000,
+      "jsonBytes": 1168814,
+      "inputSha256": "4d505f04547273712b2e240600c6022280a52b8ca4f99b2bc395d69a6a4ff2a3",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 94361,
+          "newBytes": 81706,
+          "savedBytes": 12655,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 92521,
+          "newBytes": 80002,
+          "savedBytes": 12519,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 85047,
+          "newBytes": 76589,
+          "savedBytes": 8458,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 90564
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 102,
+      "messages": 10000,
+      "jsonBytes": 1169972,
+      "inputSha256": "45de68c5014dd6b5cd06d558e09ef915cb7be37853c7a177ebe78a5a23513c6f",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 92045,
+          "newBytes": 79602,
+          "savedBytes": 12443,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 89758,
+          "newBytes": 78011,
+          "savedBytes": 11747,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 83874,
+          "newBytes": 75016,
+          "savedBytes": 8858,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 90106
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 103,
+      "messages": 10000,
+      "jsonBytes": 1170347,
+      "inputSha256": "86a86c03c2ced992e2a0dd50fb9b5edfb79baf5a6684f90598cdb21d8ec9f6ac",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 95289,
+          "newBytes": 82810,
+          "savedBytes": 12479,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 93807,
+          "newBytes": 81503,
+          "savedBytes": 12304,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 86646,
+          "newBytes": 78116,
+          "savedBytes": 8530,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 90830
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 104,
+      "messages": 10000,
+      "jsonBytes": 1170739,
+      "inputSha256": "b752e3ff57557bd0604e8169232ecab61a15e89a6b459d73d0f3bff0f2e9922d",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 96478,
+          "newBytes": 83964,
+          "savedBytes": 12514,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 95015,
+          "newBytes": 82693,
+          "savedBytes": 12322,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 88510,
+          "newBytes": 79472,
+          "savedBytes": 9038,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 91827
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 105,
+      "messages": 10000,
+      "jsonBytes": 1170045,
+      "inputSha256": "b6392f0999b0139fc8e3e0719d196ff9ad9cbc151cd5c4498b941d2ed6c673ac",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 93033,
+          "newBytes": 80645,
+          "savedBytes": 12388,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 91690,
+          "newBytes": 79404,
+          "savedBytes": 12286,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 84842,
+          "newBytes": 76808,
+          "savedBytes": 8034,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 88902
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 106,
+      "messages": 10000,
+      "jsonBytes": 1171206,
+      "inputSha256": "8f38b032eba2471747a5044d59fef53f545a53e431209bc8d85814f696c51b69",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 91926,
+          "newBytes": 79716,
+          "savedBytes": 12210,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 90519,
+          "newBytes": 78464,
+          "savedBytes": 12055,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 84389,
+          "newBytes": 75438,
+          "savedBytes": 8951,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 88136
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 107,
+      "messages": 10000,
+      "jsonBytes": 1171865,
+      "inputSha256": "0c914efe31839eff31d4f20e8fade30efdf646fa38fd662e419868e4778126a7",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97326,
+          "newBytes": 84833,
+          "savedBytes": 12493,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 96113,
+          "newBytes": 83704,
+          "savedBytes": 12409,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89499,
+          "newBytes": 80643,
+          "savedBytes": 8856,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92277
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 108,
+      "messages": 10000,
+      "jsonBytes": 1170328,
+      "inputSha256": "6e54739fc69c734e2eb83a87ac8321152f87ec85185153f8f68dccff2727efaa",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 96063,
+          "newBytes": 83623,
+          "savedBytes": 12440,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 94341,
+          "newBytes": 82124,
+          "savedBytes": 12217,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 87659,
+          "newBytes": 78945,
+          "savedBytes": 8714,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 93104
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 109,
+      "messages": 10000,
+      "jsonBytes": 1169730,
+      "inputSha256": "f04fecd7e8f0976f7319bb56e29d6b03ceb8c98a52156b42172e3cd31900cee7",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 92240,
+          "newBytes": 79852,
+          "savedBytes": 12388,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 90307,
+          "newBytes": 78195,
+          "savedBytes": 12112,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 83889,
+          "newBytes": 75214,
+          "savedBytes": 8675,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 90272
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 110,
+      "messages": 10000,
+      "jsonBytes": 1170289,
+      "inputSha256": "f9427dfbb01e33c83b03b0d5aff46ab9ad33a76939f492112440f3f14b04a843",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 95294,
+          "newBytes": 82925,
+          "savedBytes": 12369,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 93676,
+          "newBytes": 81487,
+          "savedBytes": 12189,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 87040,
+          "newBytes": 78288,
+          "savedBytes": 8752,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92049
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 111,
+      "messages": 10000,
+      "jsonBytes": 1170600,
+      "inputSha256": "047d02b28fa618a39858f323db669e4e4c84638c99c9fc1043ef5a0f21c87e29",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 97686,
+          "newBytes": 85050,
+          "savedBytes": 12636,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 95739,
+          "newBytes": 83804,
+          "savedBytes": 11935,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 89353,
+          "newBytes": 80615,
+          "savedBytes": 8738,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 92772
+    },
+    {
+      "symbol": "BTCUSDT",
+      "batch": 112,
+      "messages": 4623,
+      "jsonBytes": 541153,
+      "inputSha256": "cdf5546284e8ac69857e5801e2caebfeb7f27f5270a85a15f50adb5115e4403c",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 57128,
+          "newBytes": 40119,
+          "savedBytes": 17009,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 45378,
+          "newBytes": 38987,
+          "savedBytes": 6391,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 41763,
+          "newBytes": 37576,
+          "savedBytes": 4187,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 43008
+    },
+    {
+      "symbol": "LTCUSDT",
+      "batch": 1,
+      "messages": 10000,
+      "jsonBytes": 1130909,
+      "inputSha256": "0e597d73433f6e7fe223145268fba059c03ab443c1a000631c172705d867ecc9",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 138844,
+          "newBytes": 105180,
+          "savedBytes": 33664,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 137840,
+          "newBytes": 103870,
+          "savedBytes": 33970,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 109820,
+          "newBytes": 101402,
+          "savedBytes": 8418,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 111185
+    },
+    {
+      "symbol": "LTCUSDT",
+      "batch": 2,
+      "messages": 10000,
+      "jsonBytes": 1131251,
+      "inputSha256": "e24674dd5ddbf310899a963e6b6418b0b524a1a2943e2de8c63472eedda1ab28",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 138321,
+          "newBytes": 104489,
+          "savedBytes": 33832,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 137226,
+          "newBytes": 103294,
+          "savedBytes": 33932,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 109447,
+          "newBytes": 100834,
+          "savedBytes": 8613,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 110696
+    },
+    {
+      "symbol": "LTCUSDT",
+      "batch": 3,
+      "messages": 10000,
+      "jsonBytes": 1130484,
+      "inputSha256": "9f7bf6f9d8422e63354027bc27a94e47c7b6218297a4ee0891c4afe8dac2f03e",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 138491,
+          "newBytes": 104394,
+          "savedBytes": 34097,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 137539,
+          "newBytes": 102737,
+          "savedBytes": 34802,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 108433,
+          "newBytes": 100176,
+          "savedBytes": 8257,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 110476
+    },
+    {
+      "symbol": "LTCUSDT",
+      "batch": 4,
+      "messages": 10000,
+      "jsonBytes": 1130215,
+      "inputSha256": "ea62790ee5364c289c70b51a92d152cb94ab9ddb985a3589cdd2719a471ad523",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 139447,
+          "newBytes": 105001,
+          "savedBytes": 34446,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 138028,
+          "newBytes": 103528,
+          "savedBytes": 34500,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 109183,
+          "newBytes": 100595,
+          "savedBytes": 8588,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 111270
+    },
+    {
+      "symbol": "LTCUSDT",
+      "batch": 5,
+      "messages": 10000,
+      "jsonBytes": 1130578,
+      "inputSha256": "38bdca7704e7ea35de183536107513b8f7492613b0d79289b5e221aeb107500d",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 139438,
+          "newBytes": 105275,
+          "savedBytes": 34163,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 138217,
+          "newBytes": 103969,
+          "savedBytes": 34248,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 109505,
+          "newBytes": 101105,
+          "savedBytes": 8400,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 111571
+    },
+    {
+      "symbol": "LTCUSDT",
+      "batch": 6,
+      "messages": 10000,
+      "jsonBytes": 1131547,
+      "inputSha256": "e5aee0f34649e57bd8a99a5db4a0ce5611f95c3c6dec8e6fbaf4a2ea3d49bfdb",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 138496,
+          "newBytes": 104085,
+          "savedBytes": 34411,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 137253,
+          "newBytes": 102712,
+          "savedBytes": 34541,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 108494,
+          "newBytes": 100103,
+          "savedBytes": 8391,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 110180
+    },
+    {
+      "symbol": "LTCUSDT",
+      "batch": 7,
+      "messages": 5631,
+      "jsonBytes": 636320,
+      "inputSha256": "8cbec4ac9d88d85282200de54c897dec877dc431603705f70f72aa76e58aec43",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 66138,
+          "newBytes": 60726,
+          "savedBytes": 5412,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 65515,
+          "newBytes": 59361,
+          "savedBytes": 6154,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 62035,
+          "newBytes": 57387,
+          "savedBytes": 4648,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 62643
+    },
+    {
+      "symbol": "LINKUSDT",
+      "batch": 1,
+      "messages": 10000,
+      "jsonBytes": 1136731,
+      "inputSha256": "2cbb6d4c8cf4285e327e1b29cc98e5473f6ea424087dee4c6d23163a2a5feec7",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 135219,
+          "newBytes": 101752,
+          "savedBytes": 33467,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 134109,
+          "newBytes": 100494,
+          "savedBytes": 33615,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 107181,
+          "newBytes": 97949,
+          "savedBytes": 9232,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 110234
+    },
+    {
+      "symbol": "LINKUSDT",
+      "batch": 2,
+      "messages": 10000,
+      "jsonBytes": 1134986,
+      "inputSha256": "7c8a6a2a4c7e8fe09996887a4e816abb61cf188a6f9dd86a3723f6de0b0fe0f5",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 133964,
+          "newBytes": 100157,
+          "savedBytes": 33807,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 132634,
+          "newBytes": 99090,
+          "savedBytes": 33544,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 105509,
+          "newBytes": 96728,
+          "savedBytes": 8781,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 109433
+    },
+    {
+      "symbol": "LINKUSDT",
+      "batch": 3,
+      "messages": 10000,
+      "jsonBytes": 1136231,
+      "inputSha256": "7d871869917dc1edd2992eb72dc5c57c87caf3d5deecf368cd0da2cf75b9f18a",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 135592,
+          "newBytes": 102206,
+          "savedBytes": 33386,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 134434,
+          "newBytes": 101258,
+          "savedBytes": 33176,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 107478,
+          "newBytes": 98799,
+          "savedBytes": 8679,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 110631
+    },
+    {
+      "symbol": "LINKUSDT",
+      "batch": 4,
+      "messages": 10000,
+      "jsonBytes": 1137326,
+      "inputSha256": "48deae3193cf29e134b40ad4f7a524e15e5ae427781fd7569e2ea43808930f92",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 136107,
+          "newBytes": 102606,
+          "savedBytes": 33501,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 134861,
+          "newBytes": 101663,
+          "savedBytes": 33198,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 108194,
+          "newBytes": 99006,
+          "savedBytes": 9188,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 111258
+    },
+    {
+      "symbol": "LINKUSDT",
+      "batch": 5,
+      "messages": 10000,
+      "jsonBytes": 1135576,
+      "inputSha256": "3135331756e3cb130783b9842872e6891ed65d58d597bbd33e219843cb121c0d",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 136258,
+          "newBytes": 102151,
+          "savedBytes": 34107,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 135046,
+          "newBytes": 101111,
+          "savedBytes": 33935,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 108057,
+          "newBytes": 98717,
+          "savedBytes": 9340,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 111382
+    },
+    {
+      "symbol": "LINKUSDT",
+      "batch": 6,
+      "messages": 10000,
+      "jsonBytes": 1136984,
+      "inputSha256": "2ea3a451219a198d8546f5cadc6bc0cdc25d92bfb0b6b03f99a938a499d2a992",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 136885,
+          "newBytes": 102297,
+          "savedBytes": 34588,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 134891,
+          "newBytes": 101264,
+          "savedBytes": 33627,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 107601,
+          "newBytes": 98763,
+          "savedBytes": 8838,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 111116
+    },
+    {
+      "symbol": "LINKUSDT",
+      "batch": 7,
+      "messages": 10000,
+      "jsonBytes": 1137472,
+      "inputSha256": "0e50b83e15089cd611f9497bdd613b3ec265fc7512a99ec155e885de05edf865",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 133201,
+          "newBytes": 99919,
+          "savedBytes": 33282,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 132060,
+          "newBytes": 98572,
+          "savedBytes": 33488,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 105056,
+          "newBytes": 96391,
+          "savedBytes": 8665,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 107613
+    },
+    {
+      "symbol": "LINKUSDT",
+      "batch": 8,
+      "messages": 10000,
+      "jsonBytes": 1136826,
+      "inputSha256": "4ec88dbf2a7100c14d026e6c9480f096b5280ca3e904d30bd3ba8c4dabf6f6b2",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 134915,
+          "newBytes": 101553,
+          "savedBytes": 33362,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 133845,
+          "newBytes": 100435,
+          "savedBytes": 33410,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 106997,
+          "newBytes": 97961,
+          "savedBytes": 9036,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 110347
+    },
+    {
+      "symbol": "LINKUSDT",
+      "batch": 9,
+      "messages": 10000,
+      "jsonBytes": 1136846,
+      "inputSha256": "6484b85e42fb0b9e13a4e774d846d0ca48580275cb18e158add1b73b0f96b3c2",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 135579,
+          "newBytes": 102246,
+          "savedBytes": 33333,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 134387,
+          "newBytes": 101182,
+          "savedBytes": 33205,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 107713,
+          "newBytes": 98447,
+          "savedBytes": 9266,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 110938
+    },
+    {
+      "symbol": "LINKUSDT",
+      "batch": 10,
+      "messages": 8335,
+      "jsonBytes": 949122,
+      "inputSha256": "9f45d1b5041a3f35369870581e0659188172b78a47a7b42dfc7f3a0a04374a69",
+      "configs": [
+        {
+          "level": 3,
+          "legacyBytes": 98515,
+          "newBytes": 87500,
+          "savedBytes": 11015,
+          "exact": true
+        },
+        {
+          "level": 7,
+          "legacyBytes": 97772,
+          "newBytes": 86712,
+          "savedBytes": 11060,
+          "exact": true
+        },
+        {
+          "level": 19,
+          "legacyBytes": 92226,
+          "newBytes": 84519,
+          "savedBytes": 7707,
+          "exact": true
+        }
+      ],
+      "indexedFastBytes": 94046
+    }
+  ]
+}

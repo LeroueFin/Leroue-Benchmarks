@@ -1,0 +1,400 @@
+{
+  "metadata": {
+    "measuredAt": "2026-12-01T07:21:17.358Z",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "node": "v22.23.5",
+    "zstd": "Node bundled",
+    "repeats": 3,
+    "method": "Sum of per-batch medians, three passes; 10,000-trade rolling files, input order preserved. Live encode single pass. Offline accelerated replay of complete real day, NOT a 24-hour wall-clock soak or captured WebSocket traffic. Write measures the complete archive pipeline; replay includes exact JSON reconstruction. Range excludes disk. Peak process RSS includes runtime, data and all phases; not codec working memory.",
+    "wholeProcessPeakRssKiB": 465172,
+    "profileBytes": 292,
+    "licensing": "Offline codec measurement; lease networking excluded and tested separately.",
+    "nativeCompiler": "gcc (GCC) 15.3.0",
+    "nativeHarnessSha256": "3bade9ef7da89600d845f933084ca1bf979e34007918832a94df2114c8ba61aa",
+    "nativeBinarySha256": "4c8c59030dcdd69a00539ef9eacbed341d7c05962b3d4399354e66bd6fc4945d"
+  },
+  "sources": [
+    {
+      "symbol": "BTCUSDT",
+      "date": "2024-01-01",
+      "sourceUrl": "https://data.binance.vision/data/spot/daily/trades/BTCUSDT/BTCUSDT-trades-2024-01-01.zip",
+      "zipSha256": "a312617d895cdae43a58551f05fc9bc6b97285fab2e5d0daf774b4fb61e0a0c0",
+      "csvSha256": "39bccbd4b04080d703947f14876216705720c47cb72cab3e5a75985ea8afc260",
+      "csvBytes": 82411197,
+      "messages": 1114623,
+      "firstTimestampMs": 1704067200000,
+      "lastTimestampMs": 1704153599999,
+      "jsonSha256": "1aa9eb64e10ab6e0391f3f526a13fb4f3ada4a26834aaa2980e98f796a166389"
+    },
+    {
+      "symbol": "LTCUSDT",
+      "date": "2024-01-01",
+      "sourceUrl": "https://data.binance.vision/data/spot/daily/trades/LTCUSDT/LTCUSDT-trades-2024-01-01.zip",
+      "zipSha256": "2f648a6ea388e4b81ae38c6ce4469e8e4288a349837688314a5d50c807eb0e57",
+      "csvSha256": "daab7d630dac86dbe9dcc0ac1e956d49453cdd20c2e6c65440bd63010526d64f",
+      "csvBytes": 4599171,
+      "messages": 65631,
+      "firstTimestampMs": 1704067201643,
+      "lastTimestampMs": 1704153599342,
+      "jsonSha256": "0d89c95d3435202851b6f1efecc42a904fe253d021b1e2db164db4cd217fa547"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "date": "2024-01-01",
+      "sourceUrl": "https://data.binance.vision/data/spot/daily/trades/LINKUSDT/LINKUSDT-trades-2024-01-01.zip",
+      "zipSha256": "ff887de9300277ffa9ae2a1d3febbb30e2d10bd261e873786f914b42147458cf",
+      "csvSha256": "0e76a6d25cb9a89ad0f650fac0d4f8dd7f9b6353f785653192eb99cad2e0fa6e",
+      "csvBytes": 6949695,
+      "messages": 98335,
+      "firstTimestampMs": 1704067200786,
+      "lastTimestampMs": 1704153598359,
+      "jsonSha256": "f37fa003338604f8f742317adc4bfc1735185d4cb5dd238f90adb2a5b122d5d5"
+    }
+  ],
+  "baselineMetadata": {
+    "pyarrow": "25.0.0",
+    "clickhouse": "ClickHouse local version 25.8.12.129 (official build).",
+    "runs": 1,
+    "method": "Single pass, sequential tools, one ClickHouse query thread. Parquet 10k-row files vs rolling Leroue Archive files. ClickHouse one merged day-part, including marks/indexes, rather than matching 10k-row files. Ingest/merge and replay subprocess times include startup and disk; not directly comparable to Node in-memory medians. Decimal scale 8 is recorded in schema and restored exactly. Canonical replay formatting is preserved on this dataset, not guaranteed for arbitrary original JSON.",
+    "parquetSchema": "Int64 t,p,q,quoteQty,T; Bool m,M; decimal columns scaled by 1e8. DELTA_BINARY_PACKED, no dictionary, zstd19, statistics enabled",
+    "clickhouseSchema": "t UInt64 CODEC(DoubleDelta,ZSTD(19)), p Decimal64(8) CODEC(Delta(8),ZSTD(19)), q Decimal64(8) CODEC(Delta(8),ZSTD(19)), quoteQty Decimal64(8) CODEC(Delta(8),ZSTD(19)), T UInt64 CODEC(DoubleDelta,ZSTD(19)), m Bool CODEC(ZSTD(19)), M Bool CODEC(ZSTD(19))",
+    "peakWholePythonProcessRssKiB": 151304
+  },
+  "summary": [
+    {
+      "symbol": "BTCUSDT",
+      "messages": 1114623,
+      "batches": 112,
+      "jsonBytes": 130339986,
+      "livePayloadBytes": 28343186,
+      "liveFramedBytes": 32801678,
+      "rawFallback": 0,
+      "jsonZstd19Bytes": 10830062,
+      "gzip9Bytes": 14743694,
+      "leroueZstd19Bytes": 13050988,
+      "jsonZstd19WallMs": 35296.96190600029,
+      "jsonZstd19CpuMs": 35263.829,
+      "configs": [
+        {
+          "level": 3,
+          "indexed": false,
+          "dataBytes": 10827019,
+          "netBytes": 10827311,
+          "encodeWallMs": 13921.327854999676,
+          "encodeCpuMs": 14833.974999999999,
+          "encodeMBs": 9.362611624234535,
+          "fullJsonReplayWallMs": 4861.203346000076,
+          "fullJsonReplayMBs": 26.81228838272053,
+          "range100Ms": null
+        },
+        {
+          "level": 7,
+          "indexed": false,
+          "dataBytes": 10662918,
+          "netBytes": 10663210,
+          "encodeWallMs": 14343.687116000083,
+          "encodeCpuMs": 15120.685999999998,
+          "encodeMBs": 9.08692339326117,
+          "fullJsonReplayWallMs": 4806.181009000081,
+          "fullJsonReplayMBs": 27.11924202520143,
+          "range100Ms": null
+        },
+        {
+          "level": 19,
+          "indexed": false,
+          "dataBytes": 9884986,
+          "netBytes": 9885278,
+          "encodeWallMs": 22319.283275999787,
+          "encodeCpuMs": 23152.962999999992,
+          "encodeMBs": 5.839792630803529,
+          "fullJsonReplayWallMs": 4860.3350499998405,
+          "fullJsonReplayMBs": 26.817078382282364,
+          "range100Ms": null
+        },
+        {
+          "level": 3,
+          "indexed": true,
+          "dataBytes": 14221127,
+          "netBytes": 14221419,
+          "encodeWallMs": 13961.30325899954,
+          "encodeCpuMs": 14567.503,
+          "encodeMBs": 9.335803655434677,
+          "fullJsonReplayWallMs": 4942.640287999727,
+          "fullJsonReplayMBs": 26.370518266614187,
+          "range100Ms": {
+            "min": 3.8988620000018273,
+            "max": 10.462464000011096
+          }
+        }
+      ],
+      "parquet": {
+        "encodeWallMs": 5509.84806499946,
+        "encodeCpuMs": 5509.930286000003,
+        "replayWallMs": 7261.019942000189,
+        "replayCpuMs": 7365.3908140000085,
+        "bytes": 11076149,
+        "files": 112,
+        "exact": true,
+        "verifiedCanonicalJsonSha256": "1aa9eb64e10ab6e0391f3f526a13fb4f3ada4a26834aaa2980e98f796a166389"
+      },
+      "clickhouse": {
+        "activePartBytes": 9848025,
+        "compressedColumnBytes": 9844912,
+        "rows": 1114623,
+        "ingestAndMergeWallMs": 17083.638603000054,
+        "ingestAndMergeCpuMs": 17470.418999999998,
+        "peakProcessRssKiB": 461020,
+        "replayWallMs": 274.47456100003365,
+        "replayCpuMs": 383.04000000000116,
+        "exact": true,
+        "verifiedCanonicalJsonSha256": "1aa9eb64e10ab6e0391f3f526a13fb4f3ada4a26834aaa2980e98f796a166389"
+      },
+      "native": {
+        "messages": 1114623,
+        "jsonBytesExcludingNewlines": 129225363,
+        "livePayloadBytes": 28343186,
+        "jsonReadNs": 178.477,
+        "leroueReadNs": 42.711,
+        "valuesToFrameNs": 45.617,
+        "frameToJsonNs": 221.394,
+        "exact": true,
+        "symbol": "BTCUSDT"
+      }
+    },
+    {
+      "symbol": "LTCUSDT",
+      "messages": 65631,
+      "batches": 7,
+      "jsonBytes": 7421304,
+      "livePayloadBytes": 1774239,
+      "liveFramedBytes": 2036763,
+      "rawFallback": 0,
+      "jsonZstd19Bytes": 721840,
+      "gzip9Bytes": 980055,
+      "leroueZstd19Bytes": 942639,
+      "jsonZstd19WallMs": 2058.944755000004,
+      "jsonZstd19CpuMs": 2058.8920000000003,
+      "configs": [
+        {
+          "level": 3,
+          "indexed": false,
+          "dataBytes": 899175,
+          "netBytes": 899467,
+          "encodeWallMs": 861.3656509999419,
+          "encodeCpuMs": 912.678,
+          "encodeMBs": 8.615741748448825,
+          "fullJsonReplayWallMs": 284.3602139999857,
+          "fullJsonReplayMBs": 26.098250158161623,
+          "range100Ms": null
+        },
+        {
+          "level": 7,
+          "indexed": false,
+          "dataBytes": 891618,
+          "netBytes": 891910,
+          "encodeWallMs": 864.4437930000131,
+          "encodeCpuMs": 905.3539999999999,
+          "encodeMBs": 8.585062510825255,
+          "fullJsonReplayWallMs": 293.7780020000064,
+          "fullJsonReplayMBs": 25.26160553028691,
+          "range100Ms": null
+        },
+        {
+          "level": 19,
+          "indexed": false,
+          "dataBytes": 716917,
+          "netBytes": 717209,
+          "encodeWallMs": 1349.0939349999535,
+          "encodeCpuMs": 1393.448,
+          "encodeMBs": 5.500954238594406,
+          "fullJsonReplayWallMs": 301.1317389999167,
+          "fullJsonReplayMBs": 24.6447087399248,
+          "range100Ms": null
+        },
+        {
+          "level": 3,
+          "indexed": true,
+          "dataBytes": 966307,
+          "netBytes": 966599,
+          "encodeWallMs": 811.7280299999402,
+          "encodeCpuMs": 849.055,
+          "encodeMBs": 9.142599153561996,
+          "fullJsonReplayWallMs": 300.32805300003383,
+          "fullJsonReplayMBs": 24.710658647659415,
+          "range100Ms": {
+            "min": 4.109580999996979,
+            "max": 7.14055000001099
+          }
+        }
+      ],
+      "parquet": {
+        "encodeWallMs": 349.42699399994126,
+        "encodeCpuMs": 349.43219899999895,
+        "replayWallMs": 455.53146000020206,
+        "replayCpuMs": 463.0195919999949,
+        "bytes": 725410,
+        "files": 7,
+        "exact": true,
+        "verifiedCanonicalJsonSha256": "0d89c95d3435202851b6f1efecc42a904fe253d021b1e2db164db4cd217fa547"
+      },
+      "clickhouse": {
+        "activePartBytes": 737930,
+        "compressedColumnBytes": 737126,
+        "rows": 65631,
+        "ingestAndMergeWallMs": 1109.8704219999718,
+        "ingestAndMergeCpuMs": 1113.9659999999942,
+        "peakProcessRssKiB": 461020,
+        "replayWallMs": 79.7766739999588,
+        "replayCpuMs": 94.06200000000453,
+        "exact": true,
+        "verifiedCanonicalJsonSha256": "0d89c95d3435202851b6f1efecc42a904fe253d021b1e2db164db4cd217fa547"
+      },
+      "native": {
+        "messages": 65631,
+        "jsonBytesExcludingNewlines": 7355673,
+        "livePayloadBytes": 1774239,
+        "jsonReadNs": 181.126,
+        "leroueReadNs": 42.625,
+        "valuesToFrameNs": 46.628,
+        "frameToJsonNs": 215.202,
+        "exact": true,
+        "symbol": "LTCUSDT"
+      }
+    },
+    {
+      "symbol": "LINKUSDT",
+      "messages": 98335,
+      "batches": 10,
+      "jsonBytes": 11178100,
+      "livePayloadBytes": 2677327,
+      "liveFramedBytes": 3070667,
+      "rawFallback": 0,
+      "jsonZstd19Bytes": 1022321,
+      "gzip9Bytes": 1362471,
+      "leroueZstd19Bytes": 1368749,
+      "jsonZstd19WallMs": 3078.8917619999847,
+      "jsonZstd19CpuMs": 3078.7520000000004,
+      "configs": [
+        {
+          "level": 3,
+          "indexed": false,
+          "dataBytes": 1316235,
+          "netBytes": 1316527,
+          "encodeWallMs": 1334.9198160000378,
+          "encodeCpuMs": 1419.016,
+          "encodeMBs": 8.37361155780437,
+          "fullJsonReplayWallMs": 457.6332330000587,
+          "fullJsonReplayMBs": 24.425892164170182,
+          "range100Ms": null
+        },
+        {
+          "level": 7,
+          "indexed": false,
+          "dataBytes": 1304039,
+          "netBytes": 1304331,
+          "encodeWallMs": 1285.907734999957,
+          "encodeCpuMs": 1353.553,
+          "encodeMBs": 8.692769858795797,
+          "fullJsonReplayWallMs": 432.5477390001179,
+          "fullJsonReplayMBs": 25.842465448644855,
+          "range100Ms": null
+        },
+        {
+          "level": 19,
+          "indexed": false,
+          "dataBytes": 1056012,
+          "netBytes": 1056304,
+          "encodeWallMs": 2044.2274640000542,
+          "encodeCpuMs": 2115.43,
+          "encodeMBs": 5.468129255110968,
+          "fullJsonReplayWallMs": 444.3168050000677,
+          "fullJsonReplayMBs": 25.157950080232272,
+          "range100Ms": null
+        },
+        {
+          "level": 3,
+          "indexed": true,
+          "dataBytes": 1443677,
+          "netBytes": 1443969,
+          "encodeWallMs": 1215.5689369999454,
+          "encodeCpuMs": 1268.1509999999998,
+          "encodeMBs": 9.195776281999958,
+          "fullJsonReplayWallMs": 444.6029879999114,
+          "fullJsonReplayMBs": 25.14175635725198,
+          "range100Ms": {
+            "min": 4.0056920000351965,
+            "max": 4.879128000000492
+          }
+        }
+      ],
+      "parquet": {
+        "encodeWallMs": 486.1040480001293,
+        "encodeCpuMs": 486.09751599999737,
+        "replayWallMs": 642.5518850001026,
+        "replayCpuMs": 652.5504480000033,
+        "bytes": 1091155,
+        "files": 10,
+        "exact": true,
+        "verifiedCanonicalJsonSha256": "f37fa003338604f8f742317adc4bfc1735185d4cb5dd238f90adb2a5b122d5d5"
+      },
+      "clickhouse": {
+        "activePartBytes": 1077275,
+        "compressedColumnBytes": 1076365,
+        "rows": 98335,
+        "ingestAndMergeWallMs": 1539.5745539999552,
+        "ingestAndMergeCpuMs": 1545.9129999999986,
+        "peakProcessRssKiB": 461020,
+        "replayWallMs": 84.40256299991233,
+        "replayCpuMs": 102.6530000000001,
+        "exact": true,
+        "verifiedCanonicalJsonSha256": "f37fa003338604f8f742317adc4bfc1735185d4cb5dd238f90adb2a5b122d5d5"
+      },
+      "native": {
+        "messages": 98335,
+        "jsonBytesExcludingNewlines": 11079765,
+        "livePayloadBytes": 2677327,
+        "jsonReadNs": 176.293,
+        "leroueReadNs": 43.506,
+        "valuesToFrameNs": 48.326,
+        "frameToJsonNs": 212.187,
+        "exact": true,
+        "symbol": "LINKUSDT"
+      }
+    }
+  ],
+  "total": {
+    "messages": 1278589,
+    "jsonBytes": 148939390,
+    "livePayloadBytes": 32794752,
+    "liveFramedBytes": 37909108,
+    "rawFallback": 0,
+    "jsonZstd19Bytes": 12574223,
+    "gzip9Bytes": 17086220,
+    "leroueZstd19Bytes": 15362376,
+    "parquetBytes": 12892714,
+    "clickhousePartBytes": 11663230,
+    "profileBytes": 292,
+    "configs": [
+      {
+        "level": 3,
+        "indexed": false,
+        "netBytes": 13042721
+      },
+      {
+        "level": 7,
+        "indexed": false,
+        "netBytes": 12858867
+      },
+      {
+        "level": 19,
+        "indexed": false,
+        "netBytes": 11658207
+      },
+      {
+        "level": 3,
+        "indexed": true,
+        "netBytes": 16631403
+      }
+    ]
+  }
+}

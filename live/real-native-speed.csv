@@ -1,0 +1,4 @@
+messages,jsonBytesExcludingNewlines,livePayloadBytes,jsonReadNs,leroueReadNs,valuesToFrameNs,frameToJsonNs,exact,symbol
+1114623,129225363,28343186,178.477,42.711,45.617,221.394,true,BTCUSDT
+65631,7355673,1774239,181.126,42.625,46.628,215.202,true,LTCUSDT
+98335,11079765,2677327,176.293,43.506,48.326,212.187,true,LINKUSDT

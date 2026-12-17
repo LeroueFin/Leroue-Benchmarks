@@ -1,0 +1,208 @@
+{
+  "scope": "Frozen results and documentation only; no executable code, SDKs, profiles or owner instructions. Public copies omit private framing metadata; numeric measurements and hashes are unchanged.",
+  "files": [
+    {
+      "path": "BENCHMARK-RESULTS.md"
+    },
+    {
+      "path": "CONTRIBUTING.md"
+    },
+    {
+      "path": "CSV-INDEX.md"
+    },
+    {
+      "path": "METHODOLOGY.md"
+    },
+    {
+      "path": "README.md"
+    },
+    {
+      "path": "archive/README.md"
+    },
+    {
+      "path": "archive/column-delta-phases-all-fields.csv"
+    },
+    {
+      "path": "archive/column-delta-phases.csv"
+    },
+    {
+      "path": "archive/column-delta-phases.json",
+      "scalar_fields": 4230
+    },
+    {
+      "path": "archive/column-delta-real-all-fields.csv"
+    },
+    {
+      "path": "archive/column-delta-real.csv"
+    },
+    {
+      "path": "archive/column-delta-real.json",
+      "scalar_fields": 2714
+    },
+    {
+      "path": "archive/column-delta-results.csv"
+    },
+    {
+      "path": "archive/column-delta-summary-all-fields.csv"
+    },
+    {
+      "path": "archive/column-delta-summary.json",
+      "scalar_fields": 351
+    },
+    {
+      "path": "archive/column-delta-synthetic-all-fields.csv"
+    },
+    {
+      "path": "archive/column-delta-synthetic.csv"
+    },
+    {
+      "path": "archive/column-delta-synthetic.json",
+      "scalar_fields": 1804
+    },
+    {
+      "path": "archive/current-competitors.csv"
+    },
+    {
+      "path": "archive/current-real-day-markets.csv"
+    },
+    {
+      "path": "archive/current-real-day-totals.csv"
+    },
+    {
+      "path": "archive/native-archive-speed.csv"
+    },
+    {
+      "path": "archive/real-day-baselines-all-fields.csv"
+    },
+    {
+      "path": "archive/real-day-baselines.csv"
+    },
+    {
+      "path": "archive/real-day-baselines.json",
+      "scalar_fields": 64
+    },
+    {
+      "path": "archive/real-day-current-all-fields.csv"
+    },
+    {
+      "path": "archive/real-day-current-markets.csv"
+    },
+    {
+      "path": "archive/real-day-current.csv"
+    },
+    {
+      "path": "archive/real-day-current.json",
+      "scalar_fields": 1442
+    },
+    {
+      "path": "archive/synthetic-90-results-all-fields.csv"
+    },
+    {
+      "path": "archive/synthetic-90-results.csv"
+    },
+    {
+      "path": "archive/synthetic-90-results.json",
+      "scalar_fields": 1330
+    },
+    {
+      "path": "archive/synthetic-90-tests-all-fields.csv"
+    },
+    {
+      "path": "archive/synthetic-90-tests.json",
+      "scalar_fields": 234
+    },
+    {
+      "path": "archive/synthetic-presets-indexed-all-fields.csv"
+    },
+    {
+      "path": "archive/synthetic-presets-indexed.csv"
+    },
+    {
+      "path": "archive/synthetic-presets-indexed.json",
+      "scalar_fields": 1496
+    },
+    {
+      "path": "flow/README.md"
+    },
+    {
+      "path": "flow/original-real-day-totals.csv"
+    },
+    {
+      "path": "flow/real-day-batches.csv"
+    },
+    {
+      "path": "flow/real-day-results-all-fields.csv"
+    },
+    {
+      "path": "flow/real-day-results.json",
+      "scalar_fields": 7281
+    },
+    {
+      "path": "flow/real-day-summary.csv"
+    },
+    {
+      "path": "flow/real-native-results-all-fields.csv"
+    },
+    {
+      "path": "flow/real-native-results.json",
+      "scalar_fields": 27
+    },
+    {
+      "path": "flow/sources-all-fields.csv"
+    },
+    {
+      "path": "flow/sources.csv"
+    },
+    {
+      "path": "flow/sources.json",
+      "scalar_fields": 30
+    },
+    {
+      "path": "flow/summary-all-fields.csv"
+    },
+    {
+      "path": "flow/summary.json",
+      "scalar_fields": 312
+    },
+    {
+      "path": "live/README.md"
+    },
+    {
+      "path": "live/native-bench-all-fields.csv"
+    },
+    {
+      "path": "live/native-bench.csv"
+    },
+    {
+      "path": "live/native-bench.json",
+      "scalar_fields": 93
+    },
+    {
+      "path": "live/real-native-speed.csv"
+    },
+    {
+      "path": "live/synthetic-90-results-all-fields.csv"
+    },
+    {
+      "path": "live/synthetic-90-results.csv"
+    },
+    {
+      "path": "live/synthetic-90-results.json",
+      "scalar_fields": 1068
+    },
+    {
+      "path": "live/synthetic-suite-all-fields.csv"
+    },
+    {
+      "path": "live/synthetic-suite.json",
+      "scalar_fields": 78
+    },
+    {
+      "path": "wire/binary-wire-results-all-fields.csv"
+    },
+    {
+      "path": "wire/binary-wire-results.json",
+      "scalar_fields": 34
+    }
+  ]
+}

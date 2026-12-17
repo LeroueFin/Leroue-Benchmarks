@@ -1,0 +1,2204 @@
+{
+  "metadata": {
+    "date": "2026-11-30T08:10:05.105Z",
+    "runtime": "v22.23.5",
+    "zstd": "node built-in",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logicalCpus": 8,
+    "platform": "linux",
+    "arch": "x64",
+    "repeats": 3,
+    "summary": "median after one warm-up; sequential fresh worker per configuration; same synthetic seed 42 and 10,000 rows per feed",
+    "memory": "Whole-worker process peak RSS, includes fixtures, runtime, all phases and warm-ups; NOT codec working memory.",
+    "scope": "Node SDK only, not native C. Compression, split, full JSON replay and CPU time separated. No ClickHouse/kdb+ superiority claim."
+  },
+  "rows": [
+    {
+      "feed": "Binance_A",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": null,
+      "jsonBytes": 1354981,
+      "jsonZstd19Bytes": 115596,
+      "archiveBytes": 68761,
+      "vsJsonZstd19Pct": 40.52,
+      "encode": {
+        "wallMs": 128.467,
+        "cpuMs": 141.643,
+        "originalJsonMBs": 10.55
+      },
+      "fullJsonReplay": {
+        "wallMs": 45.469,
+        "cpuMs": 71.641,
+        "originalJsonMBs": 29.8
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 300.38,
+        "cpuMs": 301.996,
+        "originalJsonMBs": 4.51
+      },
+      "splitOnly": {
+        "wallMs": 38.047,
+        "cpuMs": 39.007,
+        "originalJsonMBs": 35.61
+      },
+      "backendOnly": {
+        "wallMs": 1.018,
+        "cpuMs": 1.039,
+        "originalJsonMBs": 1331.42
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 257152,
+      "exact": true
+    },
+    {
+      "feed": "Binance_A",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": 1000,
+      "jsonBytes": 1354981,
+      "jsonZstd19Bytes": 115596,
+      "archiveBytes": 85645,
+      "vsJsonZstd19Pct": 25.91,
+      "encode": {
+        "wallMs": 128.311,
+        "cpuMs": 133.328,
+        "originalJsonMBs": 10.56
+      },
+      "fullJsonReplay": {
+        "wallMs": 48.607,
+        "cpuMs": 69.238,
+        "originalJsonMBs": 27.88
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 299.31,
+        "cpuMs": 299.296,
+        "originalJsonMBs": 4.53
+      },
+      "splitOnly": {
+        "wallMs": 41.231,
+        "cpuMs": 56.211,
+        "originalJsonMBs": 32.86
+      },
+      "backendOnly": {
+        "wallMs": 0.93,
+        "cpuMs": 0.933,
+        "originalJsonMBs": 1457.1
+      },
+      "range100": {
+        "wallMs": 4.111,
+        "cpuMs": 4.876
+      },
+      "wholeWorkerPeakRssKiB": 212988,
+      "exact": true
+    },
+    {
+      "feed": "Binance_A",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": null,
+      "jsonBytes": 1354981,
+      "jsonZstd19Bytes": 115596,
+      "archiveBytes": 68567,
+      "vsJsonZstd19Pct": 40.68,
+      "encode": {
+        "wallMs": 133.615,
+        "cpuMs": 143.741,
+        "originalJsonMBs": 10.14
+      },
+      "fullJsonReplay": {
+        "wallMs": 46.594,
+        "cpuMs": 71.9,
+        "originalJsonMBs": 29.08
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 301.429,
+        "cpuMs": 301.425,
+        "originalJsonMBs": 4.5
+      },
+      "splitOnly": {
+        "wallMs": 40.387,
+        "cpuMs": 42.662,
+        "originalJsonMBs": 33.55
+      },
+      "backendOnly": {
+        "wallMs": 2.931,
+        "cpuMs": 2.937,
+        "originalJsonMBs": 462.24
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 269176,
+      "exact": true
+    },
+    {
+      "feed": "Binance_A",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": 1000,
+      "jsonBytes": 1354981,
+      "jsonZstd19Bytes": 115596,
+      "archiveBytes": 81520,
+      "vsJsonZstd19Pct": 29.48,
+      "encode": {
+        "wallMs": 122.979,
+        "cpuMs": 127.648,
+        "originalJsonMBs": 11.02
+      },
+      "fullJsonReplay": {
+        "wallMs": 47.936,
+        "cpuMs": 69.502,
+        "originalJsonMBs": 28.27
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 299.626,
+        "cpuMs": 300.579,
+        "originalJsonMBs": 4.52
+      },
+      "splitOnly": {
+        "wallMs": 33.571,
+        "cpuMs": 46.685,
+        "originalJsonMBs": 40.36
+      },
+      "backendOnly": {
+        "wallMs": 3.151,
+        "cpuMs": 3.163,
+        "originalJsonMBs": 429.96
+      },
+      "range100": {
+        "wallMs": 3.966,
+        "cpuMs": 4.68
+      },
+      "wholeWorkerPeakRssKiB": 213332,
+      "exact": true
+    },
+    {
+      "feed": "Binance_A",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": null,
+      "jsonBytes": 1354981,
+      "jsonZstd19Bytes": 115596,
+      "archiveBytes": 64608,
+      "vsJsonZstd19Pct": 44.11,
+      "encode": {
+        "wallMs": 201.562,
+        "cpuMs": 209.116,
+        "originalJsonMBs": 6.72
+      },
+      "fullJsonReplay": {
+        "wallMs": 45.161,
+        "cpuMs": 63.17,
+        "originalJsonMBs": 30
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 305.068,
+        "cpuMs": 305.484,
+        "originalJsonMBs": 4.44
+      },
+      "splitOnly": {
+        "wallMs": 35.332,
+        "cpuMs": 36.968,
+        "originalJsonMBs": 38.35
+      },
+      "backendOnly": {
+        "wallMs": 19.42,
+        "cpuMs": 19.424,
+        "originalJsonMBs": 69.77
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 277976,
+      "exact": true
+    },
+    {
+      "feed": "Binance_A",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": 1000,
+      "jsonBytes": 1354981,
+      "jsonZstd19Bytes": 115596,
+      "archiveBytes": 78697,
+      "vsJsonZstd19Pct": 31.92,
+      "encode": {
+        "wallMs": 177.962,
+        "cpuMs": 182.271,
+        "originalJsonMBs": 7.61
+      },
+      "fullJsonReplay": {
+        "wallMs": 47.77,
+        "cpuMs": 69.47,
+        "originalJsonMBs": 28.36
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 295.741,
+        "cpuMs": 295.748,
+        "originalJsonMBs": 4.58
+      },
+      "splitOnly": {
+        "wallMs": 43.036,
+        "cpuMs": 69.893,
+        "originalJsonMBs": 31.49
+      },
+      "backendOnly": {
+        "wallMs": 19.538,
+        "cpuMs": 19.541,
+        "originalJsonMBs": 69.35
+      },
+      "range100": {
+        "wallMs": 4.468,
+        "cpuMs": 4.981
+      },
+      "wholeWorkerPeakRssKiB": 212760,
+      "exact": true
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": null,
+      "jsonBytes": 1080000,
+      "jsonZstd19Bytes": 145866,
+      "archiveBytes": 102214,
+      "vsJsonZstd19Pct": 29.93,
+      "encode": {
+        "wallMs": 120.43,
+        "cpuMs": 137.591,
+        "originalJsonMBs": 8.97
+      },
+      "fullJsonReplay": {
+        "wallMs": 44.421,
+        "cpuMs": 69.947,
+        "originalJsonMBs": 24.31
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 269.915,
+        "cpuMs": 271.439,
+        "originalJsonMBs": 4
+      },
+      "splitOnly": {
+        "wallMs": 43.155,
+        "cpuMs": 45.164,
+        "originalJsonMBs": 25.03
+      },
+      "backendOnly": {
+        "wallMs": 0.937,
+        "cpuMs": 0.942,
+        "originalJsonMBs": 1152.45
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 261336,
+      "exact": true
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": 1000,
+      "jsonBytes": 1080000,
+      "jsonZstd19Bytes": 145866,
+      "archiveBytes": 116485,
+      "vsJsonZstd19Pct": 20.14,
+      "encode": {
+        "wallMs": 114.256,
+        "cpuMs": 119.26,
+        "originalJsonMBs": 9.45
+      },
+      "fullJsonReplay": {
+        "wallMs": 49.657,
+        "cpuMs": 65.691,
+        "originalJsonMBs": 21.75
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 269.557,
+        "cpuMs": 269.583,
+        "originalJsonMBs": 4.01
+      },
+      "splitOnly": {
+        "wallMs": 40.256,
+        "cpuMs": 54.702,
+        "originalJsonMBs": 26.83
+      },
+      "backendOnly": {
+        "wallMs": 1.02,
+        "cpuMs": 1.022,
+        "originalJsonMBs": 1059.07
+      },
+      "range100": {
+        "wallMs": 4.441,
+        "cpuMs": 6.819
+      },
+      "wholeWorkerPeakRssKiB": 208932,
+      "exact": true
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": null,
+      "jsonBytes": 1080000,
+      "jsonZstd19Bytes": 145866,
+      "archiveBytes": 102126,
+      "vsJsonZstd19Pct": 29.99,
+      "encode": {
+        "wallMs": 127.063,
+        "cpuMs": 139.466,
+        "originalJsonMBs": 8.5
+      },
+      "fullJsonReplay": {
+        "wallMs": 43.186,
+        "cpuMs": 67.935,
+        "originalJsonMBs": 25.01
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 269.751,
+        "cpuMs": 269.759,
+        "originalJsonMBs": 4
+      },
+      "splitOnly": {
+        "wallMs": 49.122,
+        "cpuMs": 51.038,
+        "originalJsonMBs": 21.99
+      },
+      "backendOnly": {
+        "wallMs": 2.443,
+        "cpuMs": 2.446,
+        "originalJsonMBs": 442.17
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 266416,
+      "exact": true
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": 1000,
+      "jsonBytes": 1080000,
+      "jsonZstd19Bytes": 145866,
+      "archiveBytes": 112481,
+      "vsJsonZstd19Pct": 22.89,
+      "encode": {
+        "wallMs": 123.715,
+        "cpuMs": 128.34,
+        "originalJsonMBs": 8.73
+      },
+      "fullJsonReplay": {
+        "wallMs": 51.13,
+        "cpuMs": 67.953,
+        "originalJsonMBs": 21.12
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 277.24,
+        "cpuMs": 279.181,
+        "originalJsonMBs": 3.9
+      },
+      "splitOnly": {
+        "wallMs": 42.446,
+        "cpuMs": 59.505,
+        "originalJsonMBs": 25.44
+      },
+      "backendOnly": {
+        "wallMs": 2.656,
+        "cpuMs": 2.659,
+        "originalJsonMBs": 406.68
+      },
+      "range100": {
+        "wallMs": 4.054,
+        "cpuMs": 4.059
+      },
+      "wholeWorkerPeakRssKiB": 208964,
+      "exact": true
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": null,
+      "jsonBytes": 1080000,
+      "jsonZstd19Bytes": 145866,
+      "archiveBytes": 98222,
+      "vsJsonZstd19Pct": 32.66,
+      "encode": {
+        "wallMs": 178.057,
+        "cpuMs": 195.063,
+        "originalJsonMBs": 6.07
+      },
+      "fullJsonReplay": {
+        "wallMs": 45.175,
+        "cpuMs": 71.824,
+        "originalJsonMBs": 23.91
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 270.616,
+        "cpuMs": 270.615,
+        "originalJsonMBs": 3.99
+      },
+      "splitOnly": {
+        "wallMs": 43.879,
+        "cpuMs": 46.664,
+        "originalJsonMBs": 24.61
+      },
+      "backendOnly": {
+        "wallMs": 16.926,
+        "cpuMs": 16.93,
+        "originalJsonMBs": 63.81
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 280832,
+      "exact": true
+    },
+    {
+      "feed": "Binance_Book",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": 1000,
+      "jsonBytes": 1080000,
+      "jsonZstd19Bytes": 145866,
+      "archiveBytes": 110680,
+      "vsJsonZstd19Pct": 24.12,
+      "encode": {
+        "wallMs": 157.124,
+        "cpuMs": 162.207,
+        "originalJsonMBs": 6.87
+      },
+      "fullJsonReplay": {
+        "wallMs": 49.929,
+        "cpuMs": 65.912,
+        "originalJsonMBs": 21.63
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 270.887,
+        "cpuMs": 270.897,
+        "originalJsonMBs": 3.99
+      },
+      "splitOnly": {
+        "wallMs": 40.37,
+        "cpuMs": 54.43,
+        "originalJsonMBs": 26.75
+      },
+      "backendOnly": {
+        "wallMs": 16.979,
+        "cpuMs": 16.983,
+        "originalJsonMBs": 63.61
+      },
+      "range100": {
+        "wallMs": 4.843,
+        "cpuMs": 8.125
+      },
+      "wholeWorkerPeakRssKiB": 208792,
+      "exact": true
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": null,
+      "jsonBytes": 2559808,
+      "jsonZstd19Bytes": 349738,
+      "archiveBytes": 241355,
+      "vsJsonZstd19Pct": 30.99,
+      "encode": {
+        "wallMs": 291.983,
+        "cpuMs": 338.724,
+        "originalJsonMBs": 8.77
+      },
+      "fullJsonReplay": {
+        "wallMs": 117.495,
+        "cpuMs": 137.843,
+        "originalJsonMBs": 21.79
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 689.218,
+        "cpuMs": 690.457,
+        "originalJsonMBs": 3.71
+      },
+      "splitOnly": {
+        "wallMs": 105.96,
+        "cpuMs": 118.185,
+        "originalJsonMBs": 24.16
+      },
+      "backendOnly": {
+        "wallMs": 2.188,
+        "cpuMs": 2.193,
+        "originalJsonMBs": 1169.86
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 330156,
+      "exact": true
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": 1000,
+      "jsonBytes": 2559808,
+      "jsonZstd19Bytes": 349738,
+      "archiveBytes": 266385,
+      "vsJsonZstd19Pct": 23.83,
+      "encode": {
+        "wallMs": 284.695,
+        "cpuMs": 300.572,
+        "originalJsonMBs": 8.99
+      },
+      "fullJsonReplay": {
+        "wallMs": 110.305,
+        "cpuMs": 119.006,
+        "originalJsonMBs": 23.21
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 702.929,
+        "cpuMs": 704.661,
+        "originalJsonMBs": 3.64
+      },
+      "splitOnly": {
+        "wallMs": 103.136,
+        "cpuMs": 123.978,
+        "originalJsonMBs": 24.82
+      },
+      "backendOnly": {
+        "wallMs": 1.677,
+        "cpuMs": 1.743,
+        "originalJsonMBs": 1526.01
+      },
+      "range100": {
+        "wallMs": 10.447,
+        "cpuMs": 10.451
+      },
+      "wholeWorkerPeakRssKiB": 293212,
+      "exact": true
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": null,
+      "jsonBytes": 2559808,
+      "jsonZstd19Bytes": 349738,
+      "archiveBytes": 239734,
+      "vsJsonZstd19Pct": 31.45,
+      "encode": {
+        "wallMs": 300.311,
+        "cpuMs": 345.77,
+        "originalJsonMBs": 8.52
+      },
+      "fullJsonReplay": {
+        "wallMs": 116.689,
+        "cpuMs": 140.588,
+        "originalJsonMBs": 21.94
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 735.065,
+        "cpuMs": 735.049,
+        "originalJsonMBs": 3.48
+      },
+      "splitOnly": {
+        "wallMs": 102.519,
+        "cpuMs": 112.506,
+        "originalJsonMBs": 24.97
+      },
+      "backendOnly": {
+        "wallMs": 5.396,
+        "cpuMs": 5.402,
+        "originalJsonMBs": 474.39
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 345788,
+      "exact": true
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": 1000,
+      "jsonBytes": 2559808,
+      "jsonZstd19Bytes": 349738,
+      "archiveBytes": 259813,
+      "vsJsonZstd19Pct": 25.71,
+      "encode": {
+        "wallMs": 299.308,
+        "cpuMs": 315.554,
+        "originalJsonMBs": 8.55
+      },
+      "fullJsonReplay": {
+        "wallMs": 110.192,
+        "cpuMs": 118.655,
+        "originalJsonMBs": 23.23
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 706.305,
+        "cpuMs": 706.318,
+        "originalJsonMBs": 3.62
+      },
+      "splitOnly": {
+        "wallMs": 99.648,
+        "cpuMs": 115.861,
+        "originalJsonMBs": 25.69
+      },
+      "backendOnly": {
+        "wallMs": 5.206,
+        "cpuMs": 5.21,
+        "originalJsonMBs": 491.72
+      },
+      "range100": {
+        "wallMs": 10.33,
+        "cpuMs": 10.336
+      },
+      "wholeWorkerPeakRssKiB": 299936,
+      "exact": true
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": null,
+      "jsonBytes": 2559808,
+      "jsonZstd19Bytes": 349738,
+      "archiveBytes": 231323,
+      "vsJsonZstd19Pct": 33.86,
+      "encode": {
+        "wallMs": 476.584,
+        "cpuMs": 521.616,
+        "originalJsonMBs": 5.37
+      },
+      "fullJsonReplay": {
+        "wallMs": 118.411,
+        "cpuMs": 140.767,
+        "originalJsonMBs": 21.62
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 692.698,
+        "cpuMs": 694.339,
+        "originalJsonMBs": 3.7
+      },
+      "splitOnly": {
+        "wallMs": 103.183,
+        "cpuMs": 110.075,
+        "originalJsonMBs": 24.81
+      },
+      "backendOnly": {
+        "wallMs": 46.337,
+        "cpuMs": 46.36,
+        "originalJsonMBs": 55.24
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 393684,
+      "exact": true
+    },
+    {
+      "feed": "Binance_Depth",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": 1000,
+      "jsonBytes": 2559808,
+      "jsonZstd19Bytes": 349738,
+      "archiveBytes": 248217,
+      "vsJsonZstd19Pct": 29.03,
+      "encode": {
+        "wallMs": 489.95,
+        "cpuMs": 506.677,
+        "originalJsonMBs": 5.22
+      },
+      "fullJsonReplay": {
+        "wallMs": 110.402,
+        "cpuMs": 118.009,
+        "originalJsonMBs": 23.19
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 695.045,
+        "cpuMs": 695.016,
+        "originalJsonMBs": 3.68
+      },
+      "splitOnly": {
+        "wallMs": 100.535,
+        "cpuMs": 121.25,
+        "originalJsonMBs": 25.46
+      },
+      "backendOnly": {
+        "wallMs": 45.416,
+        "cpuMs": 45.422,
+        "originalJsonMBs": 56.36
+      },
+      "range100": {
+        "wallMs": 10.932,
+        "cpuMs": 10.945
+      },
+      "wholeWorkerPeakRssKiB": 357460,
+      "exact": true
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": null,
+      "jsonBytes": 2864943,
+      "jsonZstd19Bytes": 565501,
+      "archiveBytes": 419066,
+      "vsJsonZstd19Pct": 25.89,
+      "encode": {
+        "wallMs": 230.402,
+        "cpuMs": 272.666,
+        "originalJsonMBs": 12.43
+      },
+      "fullJsonReplay": {
+        "wallMs": 102.197,
+        "cpuMs": 128.749,
+        "originalJsonMBs": 28.03
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 763.38,
+        "cpuMs": 763.38,
+        "originalJsonMBs": 3.75
+      },
+      "splitOnly": {
+        "wallMs": 48.144,
+        "cpuMs": 50.236,
+        "originalJsonMBs": 59.51
+      },
+      "backendOnly": {
+        "wallMs": 1.75,
+        "cpuMs": 1.755,
+        "originalJsonMBs": 1636.9
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 300716,
+      "exact": true
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": 1000,
+      "jsonBytes": 2864943,
+      "jsonZstd19Bytes": 565501,
+      "archiveBytes": 436329,
+      "vsJsonZstd19Pct": 22.84,
+      "encode": {
+        "wallMs": 213.688,
+        "cpuMs": 223.76,
+        "originalJsonMBs": 13.41
+      },
+      "fullJsonReplay": {
+        "wallMs": 93.472,
+        "cpuMs": 109.427,
+        "originalJsonMBs": 30.65
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 768.728,
+        "cpuMs": 775.315,
+        "originalJsonMBs": 3.73
+      },
+      "splitOnly": {
+        "wallMs": 45.589,
+        "cpuMs": 61.436,
+        "originalJsonMBs": 62.84
+      },
+      "backendOnly": {
+        "wallMs": 2.001,
+        "cpuMs": 2.007,
+        "originalJsonMBs": 1431.68
+      },
+      "range100": {
+        "wallMs": 9.309,
+        "cpuMs": 9.972
+      },
+      "wholeWorkerPeakRssKiB": 299860,
+      "exact": true
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": null,
+      "jsonBytes": 2864943,
+      "jsonZstd19Bytes": 565501,
+      "archiveBytes": 418702,
+      "vsJsonZstd19Pct": 25.96,
+      "encode": {
+        "wallMs": 228.326,
+        "cpuMs": 259.848,
+        "originalJsonMBs": 12.55
+      },
+      "fullJsonReplay": {
+        "wallMs": 98.529,
+        "cpuMs": 123.414,
+        "originalJsonMBs": 29.08
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 729.19,
+        "cpuMs": 733.873,
+        "originalJsonMBs": 3.93
+      },
+      "splitOnly": {
+        "wallMs": 47.302,
+        "cpuMs": 49.22,
+        "originalJsonMBs": 60.57
+      },
+      "backendOnly": {
+        "wallMs": 4.117,
+        "cpuMs": 4.122,
+        "originalJsonMBs": 695.84
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 313272,
+      "exact": true
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": 1000,
+      "jsonBytes": 2864943,
+      "jsonZstd19Bytes": 565501,
+      "archiveBytes": 434464,
+      "vsJsonZstd19Pct": 23.17,
+      "encode": {
+        "wallMs": 212.958,
+        "cpuMs": 219.32,
+        "originalJsonMBs": 13.45
+      },
+      "fullJsonReplay": {
+        "wallMs": 90.941,
+        "cpuMs": 107.845,
+        "originalJsonMBs": 31.5
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 705.923,
+        "cpuMs": 705.929,
+        "originalJsonMBs": 4.06
+      },
+      "splitOnly": {
+        "wallMs": 42.144,
+        "cpuMs": 55.481,
+        "originalJsonMBs": 67.98
+      },
+      "backendOnly": {
+        "wallMs": 4.354,
+        "cpuMs": 4.371,
+        "originalJsonMBs": 658.02
+      },
+      "range100": {
+        "wallMs": 9.004,
+        "cpuMs": 9.874
+      },
+      "wholeWorkerPeakRssKiB": 300400,
+      "exact": true
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": null,
+      "jsonBytes": 2864943,
+      "jsonZstd19Bytes": 565501,
+      "archiveBytes": 413739,
+      "vsJsonZstd19Pct": 26.84,
+      "encode": {
+        "wallMs": 375.718,
+        "cpuMs": 413.291,
+        "originalJsonMBs": 7.63
+      },
+      "fullJsonReplay": {
+        "wallMs": 110.575,
+        "cpuMs": 139.172,
+        "originalJsonMBs": 25.91
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 879.771,
+        "cpuMs": 879.764,
+        "originalJsonMBs": 3.26
+      },
+      "splitOnly": {
+        "wallMs": 41.11,
+        "cpuMs": 41.252,
+        "originalJsonMBs": 69.69
+      },
+      "backendOnly": {
+        "wallMs": 42.864,
+        "cpuMs": 42.871,
+        "originalJsonMBs": 66.84
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 341880,
+      "exact": true
+    },
+    {
+      "feed": "Coinbase_B",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": 1000,
+      "jsonBytes": 2864943,
+      "jsonZstd19Bytes": 565501,
+      "archiveBytes": 430003,
+      "vsJsonZstd19Pct": 23.96,
+      "encode": {
+        "wallMs": 298.96,
+        "cpuMs": 307.911,
+        "originalJsonMBs": 9.58
+      },
+      "fullJsonReplay": {
+        "wallMs": 92.738,
+        "cpuMs": 107.477,
+        "originalJsonMBs": 30.89
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 748.76,
+        "cpuMs": 748.769,
+        "originalJsonMBs": 3.83
+      },
+      "splitOnly": {
+        "wallMs": 49.11,
+        "cpuMs": 62.9,
+        "originalJsonMBs": 58.34
+      },
+      "backendOnly": {
+        "wallMs": 43.082,
+        "cpuMs": 43.087,
+        "originalJsonMBs": 66.5
+      },
+      "range100": {
+        "wallMs": 10.689,
+        "cpuMs": 10.695
+      },
+      "wholeWorkerPeakRssKiB": 336560,
+      "exact": true
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": null,
+      "jsonBytes": 4084968,
+      "jsonZstd19Bytes": 303866,
+      "archiveBytes": 174610,
+      "vsJsonZstd19Pct": 42.54,
+      "encode": {
+        "wallMs": 286.359,
+        "cpuMs": 308.513,
+        "originalJsonMBs": 14.27
+      },
+      "fullJsonReplay": {
+        "wallMs": 105.643,
+        "cpuMs": 122.222,
+        "originalJsonMBs": 38.67
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 1292.316,
+        "cpuMs": 1292.264,
+        "originalJsonMBs": 3.16
+      },
+      "splitOnly": {
+        "wallMs": 95.194,
+        "cpuMs": 112.846,
+        "originalJsonMBs": 42.91
+      },
+      "backendOnly": {
+        "wallMs": 1.02,
+        "cpuMs": 1.034,
+        "originalJsonMBs": 4003.44
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 344864,
+      "exact": true
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": 1000,
+      "jsonBytes": 4084968,
+      "jsonZstd19Bytes": 303866,
+      "archiveBytes": 182774,
+      "vsJsonZstd19Pct": 39.85,
+      "encode": {
+        "wallMs": 270.123,
+        "cpuMs": 279.929,
+        "originalJsonMBs": 15.12
+      },
+      "fullJsonReplay": {
+        "wallMs": 108.62,
+        "cpuMs": 141.378,
+        "originalJsonMBs": 37.61
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 1282.815,
+        "cpuMs": 1282.808,
+        "originalJsonMBs": 3.18
+      },
+      "splitOnly": {
+        "wallMs": 98.446,
+        "cpuMs": 118.535,
+        "originalJsonMBs": 41.49
+      },
+      "backendOnly": {
+        "wallMs": 1.382,
+        "cpuMs": 1.388,
+        "originalJsonMBs": 2955.59
+      },
+      "range100": {
+        "wallMs": 10.286,
+        "cpuMs": 10.297
+      },
+      "wholeWorkerPeakRssKiB": 306456,
+      "exact": true
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": null,
+      "jsonBytes": 4084968,
+      "jsonZstd19Bytes": 303866,
+      "archiveBytes": 174103,
+      "vsJsonZstd19Pct": 42.7,
+      "encode": {
+        "wallMs": 296.085,
+        "cpuMs": 324.542,
+        "originalJsonMBs": 13.8
+      },
+      "fullJsonReplay": {
+        "wallMs": 108.452,
+        "cpuMs": 128.214,
+        "originalJsonMBs": 37.67
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 1352.156,
+        "cpuMs": 1352.138,
+        "originalJsonMBs": 3.02
+      },
+      "splitOnly": {
+        "wallMs": 98.414,
+        "cpuMs": 113.815,
+        "originalJsonMBs": 41.51
+      },
+      "backendOnly": {
+        "wallMs": 3.781,
+        "cpuMs": 3.787,
+        "originalJsonMBs": 1080.38
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 348896,
+      "exact": true
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": 1000,
+      "jsonBytes": 4084968,
+      "jsonZstd19Bytes": 303866,
+      "archiveBytes": 181819,
+      "vsJsonZstd19Pct": 40.16,
+      "encode": {
+        "wallMs": 272.059,
+        "cpuMs": 284.134,
+        "originalJsonMBs": 15.02
+      },
+      "fullJsonReplay": {
+        "wallMs": 108.663,
+        "cpuMs": 143.908,
+        "originalJsonMBs": 37.59
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 1297.632,
+        "cpuMs": 1297.618,
+        "originalJsonMBs": 3.15
+      },
+      "splitOnly": {
+        "wallMs": 94.177,
+        "cpuMs": 115.206,
+        "originalJsonMBs": 43.38
+      },
+      "backendOnly": {
+        "wallMs": 3.75,
+        "cpuMs": 3.785,
+        "originalJsonMBs": 1089.43
+      },
+      "range100": {
+        "wallMs": 10.093,
+        "cpuMs": 10.107
+      },
+      "wholeWorkerPeakRssKiB": 319488,
+      "exact": true
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": null,
+      "jsonBytes": 4084968,
+      "jsonZstd19Bytes": 303866,
+      "archiveBytes": 170379,
+      "vsJsonZstd19Pct": 43.93,
+      "encode": {
+        "wallMs": 420.107,
+        "cpuMs": 440.509,
+        "originalJsonMBs": 9.72
+      },
+      "fullJsonReplay": {
+        "wallMs": 106.664,
+        "cpuMs": 124.863,
+        "originalJsonMBs": 38.3
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 1345.785,
+        "cpuMs": 1345.717,
+        "originalJsonMBs": 3.04
+      },
+      "splitOnly": {
+        "wallMs": 100.051,
+        "cpuMs": 117.081,
+        "originalJsonMBs": 40.83
+      },
+      "backendOnly": {
+        "wallMs": 23.05,
+        "cpuMs": 23.054,
+        "originalJsonMBs": 177.23
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 352500,
+      "exact": true
+    },
+    {
+      "feed": "Coinbase_Ticker",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": 1000,
+      "jsonBytes": 4084968,
+      "jsonZstd19Bytes": 303866,
+      "archiveBytes": 181299,
+      "vsJsonZstd19Pct": 40.34,
+      "encode": {
+        "wallMs": 376.423,
+        "cpuMs": 385.265,
+        "originalJsonMBs": 10.85
+      },
+      "fullJsonReplay": {
+        "wallMs": 111.583,
+        "cpuMs": 139.357,
+        "originalJsonMBs": 36.61
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 1274.321,
+        "cpuMs": 1274.174,
+        "originalJsonMBs": 3.21
+      },
+      "splitOnly": {
+        "wallMs": 91.163,
+        "cpuMs": 109.087,
+        "originalJsonMBs": 44.81
+      },
+      "backendOnly": {
+        "wallMs": 23.369,
+        "cpuMs": 23.375,
+        "originalJsonMBs": 174.81
+      },
+      "range100": {
+        "wallMs": 10.132,
+        "cpuMs": 10.144
+      },
+      "wholeWorkerPeakRssKiB": 337108,
+      "exact": true
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": null,
+      "jsonBytes": 3440000,
+      "jsonZstd19Bytes": 88572,
+      "archiveBytes": 42996,
+      "vsJsonZstd19Pct": 51.46,
+      "encode": {
+        "wallMs": 248.3,
+        "cpuMs": 269.682,
+        "originalJsonMBs": 13.85
+      },
+      "fullJsonReplay": {
+        "wallMs": 108.593,
+        "cpuMs": 131.585,
+        "originalJsonMBs": 31.68
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 607.668,
+        "cpuMs": 607.651,
+        "originalJsonMBs": 5.66
+      },
+      "splitOnly": {
+        "wallMs": 66.967,
+        "cpuMs": 78.739,
+        "originalJsonMBs": 51.37
+      },
+      "backendOnly": {
+        "wallMs": 0.704,
+        "cpuMs": 0.708,
+        "originalJsonMBs": 4883.81
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 300912,
+      "exact": true
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": 1000,
+      "jsonBytes": 3440000,
+      "jsonZstd19Bytes": 88572,
+      "archiveBytes": 49087,
+      "vsJsonZstd19Pct": 44.58,
+      "encode": {
+        "wallMs": 226.244,
+        "cpuMs": 240.885,
+        "originalJsonMBs": 15.2
+      },
+      "fullJsonReplay": {
+        "wallMs": 111.751,
+        "cpuMs": 134.259,
+        "originalJsonMBs": 30.78
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 610.169,
+        "cpuMs": 610.145,
+        "originalJsonMBs": 5.64
+      },
+      "splitOnly": {
+        "wallMs": 65.422,
+        "cpuMs": 88.121,
+        "originalJsonMBs": 52.58
+      },
+      "backendOnly": {
+        "wallMs": 0.821,
+        "cpuMs": 0.834,
+        "originalJsonMBs": 4191.44
+      },
+      "range100": {
+        "wallMs": 9.913,
+        "cpuMs": 9.924
+      },
+      "wholeWorkerPeakRssKiB": 300584,
+      "exact": true
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": null,
+      "jsonBytes": 3440000,
+      "jsonZstd19Bytes": 88572,
+      "archiveBytes": 42933,
+      "vsJsonZstd19Pct": 51.53,
+      "encode": {
+        "wallMs": 244.2,
+        "cpuMs": 263.456,
+        "originalJsonMBs": 14.09
+      },
+      "fullJsonReplay": {
+        "wallMs": 105.843,
+        "cpuMs": 125.089,
+        "originalJsonMBs": 32.5
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 604.207,
+        "cpuMs": 604.979,
+        "originalJsonMBs": 5.69
+      },
+      "splitOnly": {
+        "wallMs": 66.695,
+        "cpuMs": 76.577,
+        "originalJsonMBs": 51.58
+      },
+      "backendOnly": {
+        "wallMs": 2.65,
+        "cpuMs": 2.655,
+        "originalJsonMBs": 1297.93
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 315460,
+      "exact": true
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": 1000,
+      "jsonBytes": 3440000,
+      "jsonZstd19Bytes": 88572,
+      "archiveBytes": 48615,
+      "vsJsonZstd19Pct": 45.11,
+      "encode": {
+        "wallMs": 230.68,
+        "cpuMs": 243.96,
+        "originalJsonMBs": 14.91
+      },
+      "fullJsonReplay": {
+        "wallMs": 115.234,
+        "cpuMs": 137.161,
+        "originalJsonMBs": 29.85
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 636.143,
+        "cpuMs": 638.68,
+        "originalJsonMBs": 5.41
+      },
+      "splitOnly": {
+        "wallMs": 62.491,
+        "cpuMs": 76.629,
+        "originalJsonMBs": 55.05
+      },
+      "backendOnly": {
+        "wallMs": 2.659,
+        "cpuMs": 2.664,
+        "originalJsonMBs": 1293.62
+      },
+      "range100": {
+        "wallMs": 10.428,
+        "cpuMs": 10.915
+      },
+      "wholeWorkerPeakRssKiB": 301612,
+      "exact": true
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": null,
+      "jsonBytes": 3440000,
+      "jsonZstd19Bytes": 88572,
+      "archiveBytes": 43348,
+      "vsJsonZstd19Pct": 51.06,
+      "encode": {
+        "wallMs": 395.202,
+        "cpuMs": 421.826,
+        "originalJsonMBs": 8.7
+      },
+      "fullJsonReplay": {
+        "wallMs": 104.554,
+        "cpuMs": 131.323,
+        "originalJsonMBs": 32.9
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 598.538,
+        "cpuMs": 598.517,
+        "originalJsonMBs": 5.75
+      },
+      "splitOnly": {
+        "wallMs": 63.653,
+        "cpuMs": 72.407,
+        "originalJsonMBs": 54.04
+      },
+      "backendOnly": {
+        "wallMs": 13.067,
+        "cpuMs": 13.072,
+        "originalJsonMBs": 263.26
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 358452,
+      "exact": true
+    },
+    {
+      "feed": "OANDA_C",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": 1000,
+      "jsonBytes": 3440000,
+      "jsonZstd19Bytes": 88572,
+      "archiveBytes": 48519,
+      "vsJsonZstd19Pct": 45.22,
+      "encode": {
+        "wallMs": 483.795,
+        "cpuMs": 490.227,
+        "originalJsonMBs": 7.11
+      },
+      "fullJsonReplay": {
+        "wallMs": 128.918,
+        "cpuMs": 142.319,
+        "originalJsonMBs": 26.68
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 613.396,
+        "cpuMs": 613.393,
+        "originalJsonMBs": 5.61
+      },
+      "splitOnly": {
+        "wallMs": 86.72,
+        "cpuMs": 109.018,
+        "originalJsonMBs": 39.67
+      },
+      "backendOnly": {
+        "wallMs": 125.795,
+        "cpuMs": 125.779,
+        "originalJsonMBs": 27.35
+      },
+      "range100": {
+        "wallMs": 10.564,
+        "cpuMs": 10.576
+      },
+      "wholeWorkerPeakRssKiB": 345692,
+      "exact": true
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": null,
+      "jsonBytes": 2913319,
+      "jsonZstd19Bytes": 457149,
+      "archiveBytes": 297748,
+      "vsJsonZstd19Pct": 34.87,
+      "encode": {
+        "wallMs": 232.565,
+        "cpuMs": 257.062,
+        "originalJsonMBs": 12.53
+      },
+      "fullJsonReplay": {
+        "wallMs": 113.896,
+        "cpuMs": 142.791,
+        "originalJsonMBs": 25.58
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 804.975,
+        "cpuMs": 810.397,
+        "originalJsonMBs": 3.62
+      },
+      "splitOnly": {
+        "wallMs": 38.954,
+        "cpuMs": 41.876,
+        "originalJsonMBs": 74.79
+      },
+      "backendOnly": {
+        "wallMs": 1.815,
+        "cpuMs": 1.829,
+        "originalJsonMBs": 1604.92
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 301932,
+      "exact": true
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": 1000,
+      "jsonBytes": 2913319,
+      "jsonZstd19Bytes": 457149,
+      "archiveBytes": 311870,
+      "vsJsonZstd19Pct": 31.78,
+      "encode": {
+        "wallMs": 216.734,
+        "cpuMs": 227.916,
+        "originalJsonMBs": 13.44
+      },
+      "fullJsonReplay": {
+        "wallMs": 116.814,
+        "cpuMs": 136.957,
+        "originalJsonMBs": 24.94
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 786.1,
+        "cpuMs": 792.732,
+        "originalJsonMBs": 3.71
+      },
+      "splitOnly": {
+        "wallMs": 38.805,
+        "cpuMs": 52.258,
+        "originalJsonMBs": 75.08
+      },
+      "backendOnly": {
+        "wallMs": 1.85,
+        "cpuMs": 1.853,
+        "originalJsonMBs": 1575.08
+      },
+      "range100": {
+        "wallMs": 11.628,
+        "cpuMs": 11.634
+      },
+      "wholeWorkerPeakRssKiB": 299964,
+      "exact": true
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": null,
+      "jsonBytes": 2913319,
+      "jsonZstd19Bytes": 457149,
+      "archiveBytes": 297105,
+      "vsJsonZstd19Pct": 35.01,
+      "encode": {
+        "wallMs": 235.474,
+        "cpuMs": 258.539,
+        "originalJsonMBs": 12.37
+      },
+      "fullJsonReplay": {
+        "wallMs": 120.602,
+        "cpuMs": 143.225,
+        "originalJsonMBs": 24.16
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 820.575,
+        "cpuMs": 827.314,
+        "originalJsonMBs": 3.55
+      },
+      "splitOnly": {
+        "wallMs": 40.688,
+        "cpuMs": 43.699,
+        "originalJsonMBs": 71.6
+      },
+      "backendOnly": {
+        "wallMs": 4.232,
+        "cpuMs": 4.251,
+        "originalJsonMBs": 688.37
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 315468,
+      "exact": true
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": 1000,
+      "jsonBytes": 2913319,
+      "jsonZstd19Bytes": 457149,
+      "archiveBytes": 309128,
+      "vsJsonZstd19Pct": 32.38,
+      "encode": {
+        "wallMs": 221.253,
+        "cpuMs": 233.287,
+        "originalJsonMBs": 13.17
+      },
+      "fullJsonReplay": {
+        "wallMs": 109.155,
+        "cpuMs": 134.511,
+        "originalJsonMBs": 26.69
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 786.571,
+        "cpuMs": 785.068,
+        "originalJsonMBs": 3.7
+      },
+      "splitOnly": {
+        "wallMs": 40.41,
+        "cpuMs": 54.919,
+        "originalJsonMBs": 72.09
+      },
+      "backendOnly": {
+        "wallMs": 4.338,
+        "cpuMs": 4.344,
+        "originalJsonMBs": 671.64
+      },
+      "range100": {
+        "wallMs": 9.775,
+        "cpuMs": 9.779
+      },
+      "wholeWorkerPeakRssKiB": 299236,
+      "exact": true
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": null,
+      "jsonBytes": 2913319,
+      "jsonZstd19Bytes": 457149,
+      "archiveBytes": 292398,
+      "vsJsonZstd19Pct": 36.04,
+      "encode": {
+        "wallMs": 344.18,
+        "cpuMs": 393.294,
+        "originalJsonMBs": 8.46
+      },
+      "fullJsonReplay": {
+        "wallMs": 108.118,
+        "cpuMs": 138.994,
+        "originalJsonMBs": 26.95
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 783.113,
+        "cpuMs": 785.647,
+        "originalJsonMBs": 3.72
+      },
+      "splitOnly": {
+        "wallMs": 40.856,
+        "cpuMs": 45.68,
+        "originalJsonMBs": 71.31
+      },
+      "backendOnly": {
+        "wallMs": 39.463,
+        "cpuMs": 39.468,
+        "originalJsonMBs": 73.82
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 346028,
+      "exact": true
+    },
+    {
+      "feed": "Bybit_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": 1000,
+      "jsonBytes": 2913319,
+      "jsonZstd19Bytes": 457149,
+      "archiveBytes": 304223,
+      "vsJsonZstd19Pct": 33.45,
+      "encode": {
+        "wallMs": 330.872,
+        "cpuMs": 341.367,
+        "originalJsonMBs": 8.8
+      },
+      "fullJsonReplay": {
+        "wallMs": 107.225,
+        "cpuMs": 133.14,
+        "originalJsonMBs": 27.17
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 784.415,
+        "cpuMs": 788.148,
+        "originalJsonMBs": 3.71
+      },
+      "splitOnly": {
+        "wallMs": 42.323,
+        "cpuMs": 55.246,
+        "originalJsonMBs": 68.83
+      },
+      "backendOnly": {
+        "wallMs": 39.329,
+        "cpuMs": 39.338,
+        "originalJsonMBs": 74.08
+      },
+      "range100": {
+        "wallMs": 9.657,
+        "cpuMs": 9.661
+      },
+      "wholeWorkerPeakRssKiB": 332244,
+      "exact": true
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": null,
+      "jsonBytes": 1815012,
+      "jsonZstd19Bytes": 119855,
+      "archiveBytes": 63604,
+      "vsJsonZstd19Pct": 46.93,
+      "encode": {
+        "wallMs": 140.698,
+        "cpuMs": 162.778,
+        "originalJsonMBs": 12.9
+      },
+      "fullJsonReplay": {
+        "wallMs": 63.764,
+        "cpuMs": 88.89,
+        "originalJsonMBs": 28.46
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 642.817,
+        "cpuMs": 641.5,
+        "originalJsonMBs": 2.82
+      },
+      "splitOnly": {
+        "wallMs": 36.219,
+        "cpuMs": 39.379,
+        "originalJsonMBs": 50.11
+      },
+      "backendOnly": {
+        "wallMs": 0.693,
+        "cpuMs": 0.705,
+        "originalJsonMBs": 2620.2
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 272372,
+      "exact": true
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": 1000,
+      "jsonBytes": 1815012,
+      "jsonZstd19Bytes": 119855,
+      "archiveBytes": 67295,
+      "vsJsonZstd19Pct": 43.85,
+      "encode": {
+        "wallMs": 129.826,
+        "cpuMs": 135.654,
+        "originalJsonMBs": 13.98
+      },
+      "fullJsonReplay": {
+        "wallMs": 54.533,
+        "cpuMs": 68.694,
+        "originalJsonMBs": 33.28
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 643.87,
+        "cpuMs": 643.851,
+        "originalJsonMBs": 2.82
+      },
+      "splitOnly": {
+        "wallMs": 42.316,
+        "cpuMs": 53.22,
+        "originalJsonMBs": 42.89
+      },
+      "backendOnly": {
+        "wallMs": 0.766,
+        "cpuMs": 0.769,
+        "originalJsonMBs": 2370.57
+      },
+      "range100": {
+        "wallMs": 5.375,
+        "cpuMs": 5.386
+      },
+      "wholeWorkerPeakRssKiB": 225920,
+      "exact": true
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": null,
+      "jsonBytes": 1815012,
+      "jsonZstd19Bytes": 119855,
+      "archiveBytes": 62952,
+      "vsJsonZstd19Pct": 47.48,
+      "encode": {
+        "wallMs": 136.4,
+        "cpuMs": 154.969,
+        "originalJsonMBs": 13.31
+      },
+      "fullJsonReplay": {
+        "wallMs": 66.052,
+        "cpuMs": 83.556,
+        "originalJsonMBs": 27.48
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 645.374,
+        "cpuMs": 645.38,
+        "originalJsonMBs": 2.81
+      },
+      "splitOnly": {
+        "wallMs": 33.295,
+        "cpuMs": 34.84,
+        "originalJsonMBs": 54.51
+      },
+      "backendOnly": {
+        "wallMs": 2.038,
+        "cpuMs": 2.043,
+        "originalJsonMBs": 890.46
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 276420,
+      "exact": true
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": 1000,
+      "jsonBytes": 1815012,
+      "jsonZstd19Bytes": 119855,
+      "archiveBytes": 66381,
+      "vsJsonZstd19Pct": 44.62,
+      "encode": {
+        "wallMs": 129.164,
+        "cpuMs": 134.08,
+        "originalJsonMBs": 14.05
+      },
+      "fullJsonReplay": {
+        "wallMs": 54.93,
+        "cpuMs": 70.848,
+        "originalJsonMBs": 33.04
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 644.572,
+        "cpuMs": 644.54,
+        "originalJsonMBs": 2.82
+      },
+      "splitOnly": {
+        "wallMs": 47.446,
+        "cpuMs": 49.954,
+        "originalJsonMBs": 38.25
+      },
+      "backendOnly": {
+        "wallMs": 2.015,
+        "cpuMs": 2.018,
+        "originalJsonMBs": 900.91
+      },
+      "range100": {
+        "wallMs": 8.439,
+        "cpuMs": 8.444
+      },
+      "wholeWorkerPeakRssKiB": 244608,
+      "exact": true
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": null,
+      "jsonBytes": 1815012,
+      "jsonZstd19Bytes": 119855,
+      "archiveBytes": 59329,
+      "vsJsonZstd19Pct": 50.5,
+      "encode": {
+        "wallMs": 221.397,
+        "cpuMs": 237.711,
+        "originalJsonMBs": 8.2
+      },
+      "fullJsonReplay": {
+        "wallMs": 66.788,
+        "cpuMs": 87.149,
+        "originalJsonMBs": 27.18
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 649.19,
+        "cpuMs": 650.709,
+        "originalJsonMBs": 2.8
+      },
+      "splitOnly": {
+        "wallMs": 37.132,
+        "cpuMs": 38.115,
+        "originalJsonMBs": 48.88
+      },
+      "backendOnly": {
+        "wallMs": 15.826,
+        "cpuMs": 15.834,
+        "originalJsonMBs": 114.69
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 282644,
+      "exact": true
+    },
+    {
+      "feed": "OKX_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": 1000,
+      "jsonBytes": 1815012,
+      "jsonZstd19Bytes": 119855,
+      "archiveBytes": 65105,
+      "vsJsonZstd19Pct": 45.68,
+      "encode": {
+        "wallMs": 204.807,
+        "cpuMs": 209.723,
+        "originalJsonMBs": 8.86
+      },
+      "fullJsonReplay": {
+        "wallMs": 54.435,
+        "cpuMs": 69.303,
+        "originalJsonMBs": 33.34
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 651.819,
+        "cpuMs": 651.824,
+        "originalJsonMBs": 2.78
+      },
+      "splitOnly": {
+        "wallMs": 46.564,
+        "cpuMs": 50.61,
+        "originalJsonMBs": 38.98
+      },
+      "backendOnly": {
+        "wallMs": 14.813,
+        "cpuMs": 14.818,
+        "originalJsonMBs": 122.53
+      },
+      "range100": {
+        "wallMs": 9.152,
+        "cpuMs": 9.157
+      },
+      "wholeWorkerPeakRssKiB": 267200,
+      "exact": true
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": null,
+      "jsonBytes": 1217227,
+      "jsonZstd19Bytes": 114446,
+      "archiveBytes": 66518,
+      "vsJsonZstd19Pct": 41.88,
+      "encode": {
+        "wallMs": 131.664,
+        "cpuMs": 139.895,
+        "originalJsonMBs": 9.24
+      },
+      "fullJsonReplay": {
+        "wallMs": 50.336,
+        "cpuMs": 76.282,
+        "originalJsonMBs": 24.18
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 268.305,
+        "cpuMs": 268.567,
+        "originalJsonMBs": 4.54
+      },
+      "splitOnly": {
+        "wallMs": 26.842,
+        "cpuMs": 28.277,
+        "originalJsonMBs": 45.35
+      },
+      "backendOnly": {
+        "wallMs": 0.819,
+        "cpuMs": 0.823,
+        "originalJsonMBs": 1485.63
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 261144,
+      "exact": true
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 3,
+      "chunkMessages": 1000,
+      "jsonBytes": 1217227,
+      "jsonZstd19Bytes": 114446,
+      "archiveBytes": 72379,
+      "vsJsonZstd19Pct": 36.76,
+      "encode": {
+        "wallMs": 116.427,
+        "cpuMs": 122.653,
+        "originalJsonMBs": 10.45
+      },
+      "fullJsonReplay": {
+        "wallMs": 53.547,
+        "cpuMs": 75.542,
+        "originalJsonMBs": 22.73
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 270.528,
+        "cpuMs": 271.98,
+        "originalJsonMBs": 4.5
+      },
+      "splitOnly": {
+        "wallMs": 33.433,
+        "cpuMs": 45.347,
+        "originalJsonMBs": 36.41
+      },
+      "backendOnly": {
+        "wallMs": 0.904,
+        "cpuMs": 0.927,
+        "originalJsonMBs": 1346.43
+      },
+      "range100": {
+        "wallMs": 4.525,
+        "cpuMs": 4.53
+      },
+      "wholeWorkerPeakRssKiB": 212932,
+      "exact": true
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": null,
+      "jsonBytes": 1217227,
+      "jsonZstd19Bytes": 114446,
+      "archiveBytes": 65737,
+      "vsJsonZstd19Pct": 42.56,
+      "encode": {
+        "wallMs": 130.373,
+        "cpuMs": 142.14,
+        "originalJsonMBs": 9.34
+      },
+      "fullJsonReplay": {
+        "wallMs": 50.471,
+        "cpuMs": 79.353,
+        "originalJsonMBs": 24.12
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 268.159,
+        "cpuMs": 268.163,
+        "originalJsonMBs": 4.54
+      },
+      "splitOnly": {
+        "wallMs": 28.481,
+        "cpuMs": 28.49,
+        "originalJsonMBs": 42.74
+      },
+      "backendOnly": {
+        "wallMs": 2.449,
+        "cpuMs": 2.454,
+        "originalJsonMBs": 496.99
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 271960,
+      "exact": true
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 7,
+      "chunkMessages": 1000,
+      "jsonBytes": 1217227,
+      "jsonZstd19Bytes": 114446,
+      "archiveBytes": 71153,
+      "vsJsonZstd19Pct": 37.83,
+      "encode": {
+        "wallMs": 118.53,
+        "cpuMs": 124.407,
+        "originalJsonMBs": 10.27
+      },
+      "fullJsonReplay": {
+        "wallMs": 53.188,
+        "cpuMs": 73.375,
+        "originalJsonMBs": 22.89
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 275.377,
+        "cpuMs": 275.388,
+        "originalJsonMBs": 4.42
+      },
+      "splitOnly": {
+        "wallMs": 24.108,
+        "cpuMs": 37.451,
+        "originalJsonMBs": 50.49
+      },
+      "backendOnly": {
+        "wallMs": 2.543,
+        "cpuMs": 2.547,
+        "originalJsonMBs": 478.65
+      },
+      "range100": {
+        "wallMs": 4.219,
+        "cpuMs": 4.23
+      },
+      "wholeWorkerPeakRssKiB": 212632,
+      "exact": true
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": null,
+      "jsonBytes": 1217227,
+      "jsonZstd19Bytes": 114446,
+      "archiveBytes": 62788,
+      "vsJsonZstd19Pct": 45.14,
+      "encode": {
+        "wallMs": 199.221,
+        "cpuMs": 214.485,
+        "originalJsonMBs": 6.11
+      },
+      "fullJsonReplay": {
+        "wallMs": 48.98,
+        "cpuMs": 72.963,
+        "originalJsonMBs": 24.85
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 264.756,
+        "cpuMs": 266.287,
+        "originalJsonMBs": 4.6
+      },
+      "splitOnly": {
+        "wallMs": 26.713,
+        "cpuMs": 27.985,
+        "originalJsonMBs": 45.57
+      },
+      "backendOnly": {
+        "wallMs": 19.735,
+        "cpuMs": 19.74,
+        "originalJsonMBs": 61.68
+      },
+      "range100": null,
+      "wholeWorkerPeakRssKiB": 279408,
+      "exact": true
+    },
+    {
+      "feed": "Alpaca_Trade",
+      "seed": 42,
+      "messages": 10000,
+      "level": 19,
+      "chunkMessages": 1000,
+      "jsonBytes": 1217227,
+      "jsonZstd19Bytes": 114446,
+      "archiveBytes": 69648,
+      "vsJsonZstd19Pct": 39.14,
+      "encode": {
+        "wallMs": 186.111,
+        "cpuMs": 191.882,
+        "originalJsonMBs": 6.54
+      },
+      "fullJsonReplay": {
+        "wallMs": 53.446,
+        "cpuMs": 81.144,
+        "originalJsonMBs": 22.77
+      },
+      "rawJsonZstd19Encode": {
+        "wallMs": 269.833,
+        "cpuMs": 269.822,
+        "originalJsonMBs": 4.51
+      },
+      "splitOnly": {
+        "wallMs": 26.042,
+        "cpuMs": 38.321,
+        "originalJsonMBs": 46.74
+      },
+      "backendOnly": {
+        "wallMs": 20.186,
+        "cpuMs": 20.183,
+        "originalJsonMBs": 60.3
+      },
+      "range100": {
+        "wallMs": 4.284,
+        "cpuMs": 4.289
+      },
+      "wholeWorkerPeakRssKiB": 212928,
+      "exact": true
+    }
+  ]
+}

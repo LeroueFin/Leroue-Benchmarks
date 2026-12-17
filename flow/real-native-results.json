@@ -1,0 +1,35 @@
+[
+  {
+    "messages": 1114623,
+    "jsonBytesExcludingNewlines": 129225363,
+    "livePayloadBytes": 28343186,
+    "jsonReadNs": 178.477,
+    "leroueReadNs": 42.711,
+    "valuesToFrameNs": 45.617,
+    "frameToJsonNs": 221.394,
+    "exact": true,
+    "symbol": "BTCUSDT"
+  },
+  {
+    "messages": 65631,
+    "jsonBytesExcludingNewlines": 7355673,
+    "livePayloadBytes": 1774239,
+    "jsonReadNs": 181.126,
+    "leroueReadNs": 42.625,
+    "valuesToFrameNs": 46.628,
+    "frameToJsonNs": 215.202,
+    "exact": true,
+    "symbol": "LTCUSDT"
+  },
+  {
+    "messages": 98335,
+    "jsonBytesExcludingNewlines": 11079765,
+    "livePayloadBytes": 2677327,
+    "jsonReadNs": 176.293,
+    "leroueReadNs": 43.506,
+    "valuesToFrameNs": 48.326,
+    "frameToJsonNs": 212.187,
+    "exact": true,
+    "symbol": "LINKUSDT"
+  }
+]

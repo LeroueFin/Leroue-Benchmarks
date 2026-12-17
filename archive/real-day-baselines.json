@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "pyarrow": "25.0.0",
+    "clickhouse": "ClickHouse local version 25.8.12.129 (official build).",
+    "runs": 1,
+    "method": "Single pass, sequential tools, one ClickHouse query thread. Parquet 10k-row files vs rolling Leroue Archive files. ClickHouse one merged day-part, including marks/indexes, rather than matching 10k-row files. Ingest/merge and replay subprocess times include startup and disk; not directly comparable to Node in-memory medians. Decimal scale 8 is recorded in schema and restored exactly. Canonical replay formatting is preserved on this dataset, not guaranteed for arbitrary original JSON.",
+    "parquetSchema": "Int64 t,p,q,quoteQty,T; Bool m,M; decimal columns scaled by 1e8. DELTA_BINARY_PACKED, no dictionary, zstd19, statistics enabled",
+    "clickhouseSchema": "t UInt64 CODEC(DoubleDelta,ZSTD(19)), p Decimal64(8) CODEC(Delta(8),ZSTD(19)), q Decimal64(8) CODEC(Delta(8),ZSTD(19)), quoteQty Decimal64(8) CODEC(Delta(8),ZSTD(19)), T UInt64 CODEC(DoubleDelta,ZSTD(19)), m Bool CODEC(ZSTD(19)), M Bool CODEC(ZSTD(19))",
+    "peakWholePythonProcessRssKiB": 151304
+  },
+  "rows": [
+    {
+      "symbol": "BTCUSDT",
+      "parquet": {
+        "encodeWallMs": 5509.84806499946,
+        "encodeCpuMs": 5509.930286000003,
+        "replayWallMs": 7261.019942000189,
+        "replayCpuMs": 7365.3908140000085,
+        "bytes": 11076149,
+        "files": 112,
+        "exact": true,
+        "verifiedCanonicalJsonSha256": "1aa9eb64e10ab6e0391f3f526a13fb4f3ada4a26834aaa2980e98f796a166389"
+      },
+      "clickhouse": {
+        "activePartBytes": 9848025,
+        "compressedColumnBytes": 9844912,
+        "rows": 1114623,
+        "ingestAndMergeWallMs": 17083.638603000054,
+        "ingestAndMergeCpuMs": 17470.418999999998,
+        "peakProcessRssKiB": 461020,
+        "replayWallMs": 274.47456100003365,
+        "replayCpuMs": 383.04000000000116,
+        "exact": true,
+        "verifiedCanonicalJsonSha256": "1aa9eb64e10ab6e0391f3f526a13fb4f3ada4a26834aaa2980e98f796a166389"
+      }
+    },
+    {
+      "symbol": "LTCUSDT",
+      "parquet": {
+        "encodeWallMs": 349.42699399994126,
+        "encodeCpuMs": 349.43219899999895,
+        "replayWallMs": 455.53146000020206,
+        "replayCpuMs": 463.0195919999949,
+        "bytes": 725410,
+        "files": 7,
+        "exact": true,
+        "verifiedCanonicalJsonSha256": "0d89c95d3435202851b6f1efecc42a904fe253d021b1e2db164db4cd217fa547"
+      },
+      "clickhouse": {
+        "activePartBytes": 737930,
+        "compressedColumnBytes": 737126,
+        "rows": 65631,
+        "ingestAndMergeWallMs": 1109.8704219999718,
+        "ingestAndMergeCpuMs": 1113.9659999999942,
+        "peakProcessRssKiB": 461020,
+        "replayWallMs": 79.7766739999588,
+        "replayCpuMs": 94.06200000000453,
+        "exact": true,
+        "verifiedCanonicalJsonSha256": "0d89c95d3435202851b6f1efecc42a904fe253d021b1e2db164db4cd217fa547"
+      }
+    },
+    {
+      "symbol": "LINKUSDT",
+      "parquet": {
+        "encodeWallMs": 486.1040480001293,
+        "encodeCpuMs": 486.09751599999737,
+        "replayWallMs": 642.5518850001026,
+        "replayCpuMs": 652.5504480000033,
+        "bytes": 1091155,
+        "files": 10,
+        "exact": true,
+        "verifiedCanonicalJsonSha256": "f37fa003338604f8f742317adc4bfc1735185d4cb5dd238f90adb2a5b122d5d5"
+      },
+      "clickhouse": {
+        "activePartBytes": 1077275,
+        "compressedColumnBytes": 1076365,
+        "rows": 98335,
+        "ingestAndMergeWallMs": 1539.5745539999552,
+        "ingestAndMergeCpuMs": 1545.9129999999986,
+        "peakProcessRssKiB": 461020,
+        "replayWallMs": 84.40256299991233,
+        "replayCpuMs": 102.6530000000001,
+        "exact": true,
+        "verifiedCanonicalJsonSha256": "f37fa003338604f8f742317adc4bfc1735185d4cb5dd238f90adb2a5b122d5d5"
+      }
+    }
+  ]
+}
